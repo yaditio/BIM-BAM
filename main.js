@@ -5300,7 +5300,7 @@ function backupDefaultLights() {
 }
 
 function restoreDefaultLights() {
-  if (!savedDefaultLights || savedDefaultLights.length === 0) return;
+  if (!savedDefaultLights || savedDefaultLights.length === 0 || !activeSunLight) return;
   
   clearSunPositionLights();
   restoreSkyBackground();
@@ -5392,35 +5392,19 @@ function restoreSkyBackground() {
 }
 
 function updateSunPositionLight() {
-  if (!chkEnableSunPosition || !chkEnableSunPosition.checked) {
-    return;
-  }
-
+  if (!chkEnableSunPosition || !chkEnableSunPosition.checked) return;
   backupDefaultLights();
   clearDefaultLights();
 
-  const dtVal = sunDateTime ? sunDateTime.value : "";
+  const dtVal = sunDateTime ? sunDateTime.value : '';
   const date = dtVal ? new Date(dtVal) : new Date();
-
   const easting = parseFloat(geoEasting.value) || 0;
   const northing = parseFloat(geoNorthing.value) || 0;
   const epsg = geoEPSG.value || '';
-  
-  let lat = 51.5074;
-  let lon = -0.1278;
-
-  if (easting && northing) {
-    const latLon = convertToLatLon(easting, northing, epsg);
-    lat = latLon.lat;
-    lon = latLon.lon;
-  }
-
+  const { lat, lon } = easting && northing ? convertToLatLon(easting, northing, epsg) : { lat: 51.5074, lon: -0.1278 };
   const sunPos = getSunPosition(date, lat, lon);
   const altDeg = sunPos.altitude * 180 / PI;
   const azDeg = sunPos.azimuth * 180 / PI;
-
-  console.log(`[Solar Position] Lat: ${lat.toFixed(4)}, Lon: ${lon.toFixed(4)}, Time: ${date.toLocaleString()}`);
-  console.log(`[Solar Position] Altitude: ${altDeg.toFixed(2)}°, Azimuth: ${azDeg.toFixed(2)}°`);
 
   // Calculate direction vector pointing from the sun to target
   const cosAlt = Math.cos(sunPos.altitude);

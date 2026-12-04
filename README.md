@@ -26,7 +26,6 @@ BIM BAM is a web-based Building Information Modeling (BIM) viewer built with **X
   * 🏢 **Levels**: Level nodes sorted by elevation containing nested families.
 * **Revit Parameter Inspector**: Clicking on Revit objects queries their properties directly from the Data Engine's `.json` metadata, rendering rich ParameterGroups with units.
 
-
 ### 4. Model Explorer & Properties Panel
 * **Model Tree**: Structural spatial hierarchy panel with checkboxes to toggle element visibility, synchronized dynamically with 3D model clicks.
 * **Properties Inspector**: Detailed overview of attributes, properties, and custom quantities grouped by IFC Property Sets.
