@@ -74,7 +74,8 @@ Double-click `dist_desktop/BIM BAM 1.1.0.exe` after building it. The portable Wi
 * **Standard Catalog Ingestion**: Synchronized local catalog ingestion of `AHSP BM` and `AHSP SNI` standards, with a source catalog dropdown filter.
 * **Robust File Parsing**: Supports importing both flat object database dumps and nested analysis array JSON schemas (resolving empty details issues).
 * **Flat CSV Import & Export**: Export and import entire price unit analysis definitions in a flat, spreadsheet-compatible CSV format.
-* **Resource Rates Editor**: Lists Labor, Equipment, and Material. CSV and JSON exports include unpriced resources at `0`; importing a blank CSV price or a missing or null JSON price saves it as `0`.
+* **Resource Rates Editor**: Lists only Labor, Equipment, and Material for the selected region. CSV and JSON exports include unpriced resources with a price of `0`. On import, blank or missing prices are saved as `0`, replacing any existing rate for that resource in the selected region.
+* **Breakdown categories**: Price Unit Analysis shows resources previously miscategorized as `kg` under Material. `kg` remains the unit of measure, not a category.
 * **Mappings & Rules Target Synchronization**: Rules target column dynamically displays matching analysis codes alongside WBS classification codes, with safe form selection.
 * **Interactive Breakdown Editor**: Edit coefficients and waste factors inline inside the breakdown details table with automatic database saving, or add and delete resource rows instantly.
 
@@ -181,6 +182,7 @@ This project is licensed under the GNU Affero General Public License v3.0 (AGPLv
 
 ### ahs-id catalog data
 
-Bundled data: [ahs-id](https://github.com/rachmad-jenss/ahs-id), commit 0b1d16898bdf37296a64cd7e7e3a34c41de88662, copyright Rahmad J E. N. S. S., MIT license (see ahs-id-data/LICENSE). Import is additive and transactional; existing data is retained and an existing database is backed up before migration. Regional datasets, Jakarta HSP prices and Cipta Karya reference prices are included as unverified reference data and may be illustrative or outdated. Select the relevant reference region; verify prices and coefficients before relying on estimates. Unambiguous exact name, category and unit matches share available prices within the same region, including existing app prices; conflicting values are not copied. Unresolved coefficients and prices require review. Upstream HSP totals and reference material are bundled but not treated as complete regional estimates.
+Bundled data: [ahs-id](https://github.com/rachmad-jenss/ahs-id),
+copyright Rahmad J E. N. S. S., MIT license (see ahs-id-data/LICENSE). 
 
 Run importer checks with `node test-ahs-id.cjs`.
