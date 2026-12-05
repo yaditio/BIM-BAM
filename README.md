@@ -17,7 +17,7 @@ BIM BAM is a Building Information Modeling (BIM) viewer for the browser and Wind
 * An integrated **Express backend** processes uploaded `.ifc` files, converts them to `.xkt` on the fly using `@xeokit/xeokit-convert`, and streams the optimized file back to the browser for instant visualization.
 
 ### 3. Revit (.rvt) Converter & Viewer
-* **Revit to XKT Conversion**: Convert native Revit `.rvt` files into web-optimized `.xkt` models using the **Creoox Xeokit Data Engine API** (requires `XDES_API_URL`, `XDES_API_CLIENT_ID`, and `XDES_API_CLIENT_SECRET` inputs).
+* **Revit to IFC Conversion**: Install the [DDC cad2data Revit converter](https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG) separately on your local drive. In BIM BAM, enter the folder containing the converter engine (or the full path to its `.exe`) in the **RVT Converter (DDC)** input box. This converter turns native Revit `.rvt` files into `.ifc` files for the viewer.
 * **Custom Revit tree hierarchy**:
   * 📋 **Instances**: flat alphabetical list of elements.
   * 🗂️ **Families**: Category → Family → Type → Instance hierarchy.
