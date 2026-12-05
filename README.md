@@ -2,12 +2,6 @@
 
 BIM BAM is a Building Information Modeling (BIM) viewer for the browser and Windows desktop, built with **Xeokit SDK**, **Vite**, **Express**, and **Electron**. It loads, converts, and inspects IFC models and includes tools for quantity takeoff, estimation, measurement, and georeferencing.
 
-## Windows Quick Start
-
-Double-click `dist_desktop/BIM BAM 1.1.0.exe` after building it. The portable Windows x64 executable needs no installer, companion folder, or separate development server. The app saves its SQLite database and uploads in the Electron user-data folder, not beside the executable. Some conversion and analysis tools still require external runtimes or services.
-
----
-
 ## 🚀 Key Features
 
 ### 1. Model Loading & Formats
