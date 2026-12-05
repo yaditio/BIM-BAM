@@ -1,0 +1,4893 @@
+[
+  {
+    "kode_ahsp": "9.2.(1)",
+    "nama": "Marka Jalan Termoplastik",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "m2",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0025498821,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.017849 Jam/m2 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0025498821,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.017849 Jam/m2 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.0203990565,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.142793 Jam/m2 ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.17b",
+        "koefisien": 3.2895,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Kg"
+      },
+      {
+        "ref": "M.34",
+        "koefisien": 0.459,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Kg"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.05",
+        "nama": "Bulldozer 100 HP",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.0178491745,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: Jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 207457.19
+  },
+  {
+    "kode_ahsp": "9.2.(2)",
+    "nama": "Marka Jalan Bukan Termoplastic",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "m2",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0004426879,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.003099 Jam/m2 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0004426879,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.003099 Jam/m2 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.0035415029,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.024791 Jam/m2 ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.17a",
+        "koefisien": 0.5814,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: kg"
+      },
+      {
+        "ref": "M.33",
+        "koefisien": 0.03876,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Liter"
+      },
+      {
+        "ref": "M.34",
+        "koefisien": 0.459,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Kg"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.86",
+        "nama": "Peralatan E86",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.003098815,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: Jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 98553.68
+  },
+  {
+    "kode_ahsp": "9.2.(3a)",
+    "nama": "Rambu Jalan Tunggal dengan Permukaan Pemantul Engineering Grade",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0092761905,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.064933 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.018552381,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.129867 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.1391428571,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.974 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.35b",
+        "koefisien": 1,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Buah"
+      },
+      {
+        "ref": "M.25a",
+        "koefisien": 1,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Batang"
+      },
+      {
+        "ref": "M.186",
+        "koefisien": 0.016,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.0649333333,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: Jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 541144.43
+  },
+  {
+    "kode_ahsp": "9.2.(3b)",
+    "nama": "Rambu Jalan Ganda dengan Permukaan Pemantul Engineering Grade",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0133190476,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.093233 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0266380952,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.186467 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.1997857143,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.3985 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.35b",
+        "koefisien": 2,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Buah"
+      },
+      {
+        "ref": "M.25a",
+        "koefisien": 1,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Batang"
+      },
+      {
+        "ref": "M.186",
+        "koefisien": 0.016,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.0932333333,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: Jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 914862.78
+  },
+  {
+    "kode_ahsp": "9.2.(4a)",
+    "nama": "Rambu Jalan Tunggal dengan Permukaan Pemantul High Intensity Grade",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0092761905,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.064933 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.018552381,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.129867 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.0927619048,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.649333 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.35b",
+        "koefisien": 1,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Buah"
+      },
+      {
+        "ref": "M.25a",
+        "koefisien": 1,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Batang"
+      },
+      {
+        "ref": "M.186",
+        "koefisien": 0.016,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.0649333333,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: Jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 316500
+  },
+  {
+    "kode_ahsp": "9.2.(4b)",
+    "nama": "Rambu Jalan Ganda dengan Permukaan Pemantul High Intensity Grade",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0133190476,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.093233 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0266380952,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.186467 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.1331904762,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.932333 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.35b",
+        "koefisien": 2,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Buah"
+      },
+      {
+        "ref": "M.25a",
+        "koefisien": 1,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Batang"
+      },
+      {
+        "ref": "M.186",
+        "koefisien": 0.016,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.0932333333,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: Jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 902045.07
+  },
+  {
+    "kode_ahsp": "9.2.(5)",
+    "nama": "Patok Pengarah",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0064188181,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.044932 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0128376363,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.089863 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.0962822719,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.673976 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.186",
+        "koefisien": 0.034425,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.57a",
+        "koefisien": 1.8073125,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Kg"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.0449317269,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: Jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 166856.93
+  },
+  {
+    "kode_ahsp": "9.2.(6a)",
+    "nama": "Patok Kilometer",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0149809524,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.104867 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0299619048,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.209733 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.0749047619,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.524333 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.186",
+        "koefisien": 0.14688,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.57a",
+        "koefisien": 7.344,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Kg"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1048666667,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: Jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 600670.73
+  },
+  {
+    "kode_ahsp": "9.2.(6b)",
+    "nama": "Patok Hektometer",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0149809524,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.104867 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0299619048,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.209733 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.0749047619,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.524333 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.186",
+        "koefisien": 0.023625,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.57a",
+        "koefisien": 2.953125,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Kg"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1048666667,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: Jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 171025
+  },
+  {
+    "kode_ahsp": "9.2.(7)",
+    "nama": "Rel Pengaman",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "m",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0288698413,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.202089 Jam/m ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0577396825,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.404178 Jam/m ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.2309587302,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.616711 Jam/m ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.36",
+        "koefisien": 1.02,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M'"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.2020888889,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": null
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 2955866.71
+  },
+  {
+    "kode_ahsp": "9.2.(8)",
+    "nama": "Paku Jalan Tidak Memantul",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.05,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.35 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.1,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.7 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.25,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.75 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.220",
+        "koefisien": 1,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: buah"
+      },
+      {
+        "ref": "M.59",
+        "koefisien": 0.063,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 344049.17
+  },
+  {
+    "kode_ahsp": "9.2.(9a)",
+    "nama": "Paku Jalan Memantul  Bujur Sangkar",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.05,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.35 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.1,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.7 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.25,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.75 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.221",
+        "koefisien": 1,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: buah"
+      },
+      {
+        "ref": "M.59",
+        "koefisien": 0.063,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 350649.17
+  },
+  {
+    "kode_ahsp": "9.2.(9b)",
+    "nama": "Paku Jalan Memantul Persegi Panjang",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.05,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.35 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.1,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.7 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.25,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.75 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.59",
+        "koefisien": 1,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: buah"
+      },
+      {
+        "ref": "M.222",
+        "koefisien": 0.063,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 363849.17
+  },
+  {
+    "kode_ahsp": "9.2.(9c)",
+    "nama": "Paku Jalan Memantul Bulat",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.05,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.35 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.1,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.7 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.25,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.75 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.64",
+        "koefisien": 1,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: buah"
+      },
+      {
+        "ref": "M.59",
+        "koefisien": 0.063,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 373749.17
+  },
+  {
+    "kode_ahsp": "9.2.(10a)",
+    "nama": "Kerb Pracetak Jenis 1 (Peninggi/Mountable)",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "m1",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0244199546,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.17094 Jam/m1 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0976798186,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.683759 Jam/m1 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.2441995465,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.709397 Jam/m1 ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.37",
+        "koefisien": 0.055125,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.279",
+        "koefisien": 0.007875,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1709396825,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 319908.35
+  },
+  {
+    "kode_ahsp": "9.2.(10b)",
+    "nama": "Kerb Pracetak Jenis 2 (Penghalang/Barrier)",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "m1",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0253696145,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.177587 Jam/m1 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.101478458,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.710349 Jam/m1 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.2536961451,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.775873 Jam/m1 ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.37",
+        "koefisien": 0.063,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.279",
+        "koefisien": 0.01575,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1775873016,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 352808.8
+  },
+  {
+    "kode_ahsp": "9.2.(10c)",
+    "nama": "Kerb Pracetak Jenis 3 (Kerb Berparit/Gutter)",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "m1",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0253696145,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.177587 Jam/m1 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.101478458,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.710349 Jam/m1 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.2536961451,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.775873 Jam/m1 ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.37",
+        "koefisien": 0.0664125,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.279",
+        "koefisien": 0.013125,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1775873016,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 363067.32
+  },
+  {
+    "kode_ahsp": "9.2.(10d)",
+    "nama": "Kerb Pracetak Jenis 4 (Penghalang Berparit) t=20 cm",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "m1",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0265566893,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.185897 Jam/m1 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.1062267574,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.743587 Jam/m1 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.2655668934,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.858968 Jam/m1 ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.37",
+        "koefisien": 0.0798,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.279",
+        "koefisien": 0.0105,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1858968254,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 412218.13
+  },
+  {
+    "kode_ahsp": "9.2.(10e)",
+    "nama": "Kerb Pracetak Jenis 5 (Penghalang Berparit) t=30 cm",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "m1",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0265566893,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.185897 Jam/m1 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.1062267574,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.743587 Jam/m1 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.2655668934,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.858968 Jam/m1 ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.37",
+        "koefisien": 0.09765,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.279",
+        "koefisien": 0.01575,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1858968254,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 470997.58
+  },
+  {
+    "kode_ahsp": "9.2.(10f)",
+    "nama": "Kerb Pracetak Jenis 6 (Kerb dengan bukaan)",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0158730159,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.111111 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0634920635,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.444444 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.1587301587,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.111111 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.37",
+        "koefisien": 0.02457,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.279",
+        "koefisien": 0.0105,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.06",
+        "nama": "Concrete Mixer 0.3-0.6 M3",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.0098674699,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      },
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1111111111,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 175320.21
+  },
+  {
+    "kode_ahsp": "9.2.(10g)",
+    "nama": "Kerb Pracetak Jenis 7 (Kerb pd pelandaian trotoar)",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0158730159,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.111111 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0634920635,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.444444 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.1587301587,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.111111 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.37",
+        "koefisien": 0.331632,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.279",
+        "koefisien": 0.0294,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.06",
+        "nama": "Concrete Mixer 0.3-0.6 M3",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1331855422,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      },
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1111111111,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 1165085.93
+  },
+  {
+    "kode_ahsp": "9.2.(10h)",
+    "nama": "Kerb Pracetak Jenis 8 (Kerb pd pelandaian trotoar)",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0158730159,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.111111 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0634920635,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.444444 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.1587301587,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.111111 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.37",
+        "koefisien": 0.331632,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.279",
+        "koefisien": 0.0294,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.06",
+        "nama": "Concrete Mixer 0.3-0.6 M3",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1331855422,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      },
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1111111111,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 1165085.93
+  },
+  {
+    "kode_ahsp": "9.2.(10i)",
+    "nama": "Kerb Pracetak Jenis 9 (Kerb pd pelandaian trotoar)",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0158730159,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.111111 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0634920635,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.444444 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.1587301587,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.111111 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.37",
+        "koefisien": 0.331632,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.279",
+        "koefisien": 0.0294,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.06",
+        "nama": "Concrete Mixer 0.3-0.6 M3",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1331855422,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      },
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1111111111,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 1165085.93
+  },
+  {
+    "kode_ahsp": "9.2.(11)",
+    "nama": "Kerb Pracetak yang digunakan kembali",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "m",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0286861733,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.200803 Jam/m ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0573723465,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.401606 Jam/m ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.1721170396,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 1.204819 Jam/m ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.279",
+        "koefisien": 0.0165,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.06",
+        "nama": "Concrete Mixer 0.3-0.6 M3",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.006626506,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 57050.94
+  },
+  {
+    "kode_ahsp": "9.2.(12a)",
+    "nama": "Perkerasan Blok Beton pada Trotoar dan Median",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "m2",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0573723465,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.401606 Jam/m2 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.2868617326,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 2.008032 Jam/m2 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.2868617326,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 2.008032 Jam/m2 ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.78",
+        "koefisien": 1.02,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M2"
+      },
+      {
+        "ref": "M.01c",
+        "koefisien": 0.05355,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.25",
+        "nama": "Tamper (Compactor)",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.2409638554,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 319140.19
+  },
+  {
+    "kode_ahsp": "9.2.(12b)",
+    "nama": "Pembongkaran Ubin Eksisting atau Perkerasan Blok Beton Eksisting pada Trotoar atau Median",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "m2",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0026349206,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.018444 Jam/m2 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0105396825,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.073778 Jam/m2 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.0263492063,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.184444 Jam/m2 ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.08",
+        "nama": "Dump Truck 4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.0252342704,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: Jam"
+      },
+      {
+        "ref": "E.25",
+        "nama": "Tamper (Compactor)",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.0138333333,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 20197.15
+  },
+  {
+    "kode_ahsp": "9.2(13)",
+    "nama": "Beton Pemisah Jalur (Concrete Barrier)",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "m1",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0080173756,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.056122 Jam/m1 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0160347512,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.112243 Jam/m1 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.064139005,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.448973 Jam/m1 ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.59",
+        "koefisien": 0.2569875,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.39b",
+        "koefisien": 13.49184375,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Kg"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.11",
+        "nama": "Flat Bed Truck 3-4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.0561216294,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 1036897.67
+  },
+  {
+    "kode_ahsp": "9.2(14)",
+    "nama": "Unit Lampu Penerangan Jalan Lengan Tunggal, Tipe LED",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0160347512,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.112243 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0320695025,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.224487 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.12827801,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.897946 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.186",
+        "koefisien": 0.72,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.275",
+        "koefisien": 11,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M'"
+      },
+      {
+        "ref": "M.277",
+        "koefisien": 1,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Set"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.11",
+        "nama": "Flat Bed Truck 3-4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1122432587,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 6823087.2
+  },
+  {
+    "kode_ahsp": "9.2(15)",
+    "nama": "Unit Lampu Penerangan Jalan Lengan Ganda, Tipe LED",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0160347512,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.112243 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0320695025,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.224487 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.12827801,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.897946 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.186",
+        "koefisien": 0.72,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.275",
+        "koefisien": 11,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M'"
+      },
+      {
+        "ref": "M.277",
+        "koefisien": 2,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Buah"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.11",
+        "nama": "Flat Bed Truck 3-4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1122432587,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 8913087.2
+  },
+  {
+    "kode_ahsp": "9.2(16)",
+    "nama": "Unit Lampu Penerangan Jalan Lengan Tunggal, Tipe Merkuri 250 Watt",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0160347512,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.112243 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0320695025,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.224487 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.12827801,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.897946 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.186",
+        "koefisien": 0.72,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.275",
+        "koefisien": 11,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M'"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.11",
+        "nama": "Flat Bed Truck 3-4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1122432587,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 5503087.2
+  },
+  {
+    "kode_ahsp": "9.2(17)",
+    "nama": "Unit Lampu Penerangan Jalan Lengan Ganda, Tipe Merkuri 250 Watt",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0160347512,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.112243 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0320695025,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.224487 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.12827801,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.897946 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.186",
+        "koefisien": 0.72,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.275",
+        "koefisien": 11,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M'"
+      },
+      {
+        "ref": "M.276",
+        "koefisien": 2,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: buah"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.11",
+        "nama": "Flat Bed Truck 3-4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1122432587,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 6273087.2
+  },
+  {
+    "kode_ahsp": "9.2(18)",
+    "nama": "Unit Lampu Penerangan Jalan Lengan Tunggal, Tipe Merkuri 400 Watt",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0160347512,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.112243 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0320695025,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.224487 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.12827801,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.897946 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.186",
+        "koefisien": 0.72,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.275",
+        "koefisien": 11,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M'"
+      },
+      {
+        "ref": "M.276",
+        "koefisien": 1,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: buah"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.11",
+        "nama": "Flat Bed Truck 3-4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1122432587,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 5778087.2
+  },
+  {
+    "kode_ahsp": "9.2(19)",
+    "nama": "Unit Lampu Penerangan Jalan Lengan Ganda, Tipe Merkuri 400 Watt",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0160347512,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.112243 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0320695025,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.224487 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.12827801,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.897946 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.186",
+        "koefisien": 0.72,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.275",
+        "koefisien": 11,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M'"
+      },
+      {
+        "ref": "M.276",
+        "koefisien": 2,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Buah"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.11",
+        "nama": "Flat Bed Truck 3-4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.1122432587,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 6823087.2
+  },
+  {
+    "kode_ahsp": "9.2(20)",
+    "nama": "Pagar Pemisah Pedestrian Carbon Steel",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "meter",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0080173756,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.056122 Jam/meter ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0160347512,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.112243 Jam/meter ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.064139005,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.448973 Jam/meter ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.59",
+        "koefisien": 0.2569875,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.11",
+        "nama": "Flat Bed Truck 3-4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.0561216294,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 639519.58
+  },
+  {
+    "kode_ahsp": "9.2(21)",
+    "nama": "Pagar Pemisah Pedestrian Galvanised",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "meter",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.0080173756,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.056122 Jam/meter ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.0160347512,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.112243 Jam/meter ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.064139005,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.448973 Jam/meter ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.59",
+        "koefisien": 0.2569875,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M3"
+      },
+      {
+        "ref": "M.39b",
+        "koefisien": 12.41249625,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: Kg"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.11",
+        "nama": "Flat Bed Truck 3-4 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.0561216294,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 1026212.13
+  },
+  {
+    "kode_ahsp": "9.2.(22a)",
+    "nama": "Stabilisasi Dengan Tanaman",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "m2",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.01,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.07 Jam/m2 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.02",
+        "koefisien": 0.02,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.14 Jam/m2 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.04,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.28 Jam/m2 ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.273",
+        "koefisien": 1.05,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M2"
+      },
+      {
+        "ref": "M.272",
+        "koefisien": 0.125,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: kg"
+      }
+    ],
+    "peralatan": [],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 18033.87
+  },
+  {
+    "kode_ahsp": "9.2.(22b)",
+    "nama": "Stabilisasi Dengan Tanaman VS",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "m2",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.005,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.035 Jam/m2 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.03,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.21 Jam/m2 ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.273",
+        "koefisien": 3.15,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: slip/m'"
+      },
+      {
+        "ref": "M.274",
+        "koefisien": 0.0315,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: m3"
+      },
+      {
+        "ref": "M.272",
+        "koefisien": 0.125,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: kg"
+      }
+    ],
+    "peralatan": [
+      {
+        "ref": "E.23",
+        "nama": "Truck Crane 25 Ton",
+        "koef_sumber": "kalkulasi",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 0.0308333333,
+          "asumsi": {
+            "fa": 0.83,
+            "jarak_km": 8.725,
+            "jam_kerja": 7
+          }
+        },
+        "catatan": "Satuan: jam"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 40753.65
+  },
+  {
+    "kode_ahsp": "9.2.(23)",
+    "nama": "Semak/perdu …",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "m2",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.01,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.07 Jam/m2 ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.06,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.42 Jam/m2 ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.273",
+        "koefisien": 1.1,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: M2"
+      },
+      {
+        "ref": "M.271",
+        "koefisien": 0.22,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: m3"
+      },
+      {
+        "ref": "M.272",
+        "koefisien": 0.25,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: kg"
+      }
+    ],
+    "peralatan": [],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 23103.41
+  },
+  {
+    "kode_ahsp": "9.2.(24)",
+    "nama": "Pohon Jenis …",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.2",
+    "satuan_bayar": "buah",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.01,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.07 Jam/buah ÷ 7.0 jam/OH"
+      },
+      {
+        "ref": "L.01",
+        "koefisien": 0.06,
+        "koef_sumber": "kalkulasi",
+        "catatan": "Sumber: 0.42 Jam/buah ÷ 7.0 jam/OH"
+      }
+    ],
+    "bahan": [
+      {
+        "ref": "M.267",
+        "koefisien": 1,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: bh"
+      },
+      {
+        "ref": "M.271",
+        "koefisien": 0.22,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: m3"
+      },
+      {
+        "ref": "M.272",
+        "koefisien": 0.5,
+        "koef_sumber": "kalkulasi",
+        "volume_state": null,
+        "catatan": "Satuan: kg"
+      }
+    ],
+    "peralatan": [],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(2)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [],
+    "hsp_referensi": 30363.41
+  },
+  {
+    "kode_ahsp": "9.1.(1)",
+    "nama": "Mandor",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.03",
+        "koefisien": 0.14285714285714285,
+        "koef_sumber": "tabel",
+        "catatan": "1 jam = 1/7 OH dari HSD Permen"
+      }
+    ],
+    "bahan": [],
+    "peralatan": [],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 33731.96
+  },
+  {
+    "kode_ahsp": "9.1.(2)",
+    "nama": "Pekerja Biasa",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.01",
+        "koefisien": 0.14285714285714285,
+        "koef_sumber": "tabel",
+        "catatan": "1 jam = 1/7 OH dari HSD Permen"
+      }
+    ],
+    "bahan": [],
+    "peralatan": [],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 27365.02
+  },
+  {
+    "kode_ahsp": "9.1.(3)",
+    "nama": "Tukang Kayu, Tukang Batu, dsb",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [
+      {
+        "ref": "L.02",
+        "koefisien": 0.14285714285714285,
+        "koef_sumber": "tabel",
+        "catatan": "1 jam = 1/7 OH dari HSD Permen"
+      }
+    ],
+    "bahan": [],
+    "peralatan": [],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 28911.8
+  },
+  {
+    "kode_ahsp": "9.1.(4) a",
+    "nama": "Dump Truck, kapasitas 3 - 4 m³",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 854519.67
+  },
+  {
+    "kode_ahsp": "9.1.(4) b",
+    "nama": "Dump Truck, kapasitas 6 - 8 m³",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.09",
+        "nama": "Dump Truck 10 Ton (6-8 m3)",
+        "koef_sumber": "tabel",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 1,
+          "asumsi": {
+            "jam": 1
+          }
+        },
+        "catatan": "1 jam sewa dari HSD Permen"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 631570.54
+  },
+  {
+    "kode_ahsp": "9.1.(5) a",
+    "nama": "Truk Bak Datar 3 - 4 ton",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.11",
+        "nama": "Flat Bed Truck 3-4 Ton",
+        "koef_sumber": "tabel",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 1,
+          "asumsi": {
+            "jam": 1
+          }
+        },
+        "catatan": "1 jam sewa dari HSD Permen"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 396025.49
+  },
+  {
+    "kode_ahsp": "9.1.(5) b",
+    "nama": "Truk Bak Datar 6 - 8 ton",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 425561.64
+  },
+  {
+    "kode_ahsp": "9.1.(6)",
+    "nama": "Truk Tangki 3000 - 4500 Liter",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.23",
+        "nama": "Water Tanker 3000-4500 L",
+        "koef_sumber": "tabel",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 1,
+          "asumsi": {
+            "jam": 1
+          }
+        },
+        "catatan": "1 jam sewa dari HSD Permen"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 394598.56
+  },
+  {
+    "kode_ahsp": "9.1.(7)",
+    "nama": "Bulldozer 100 - 150 PK",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.04",
+        "nama": "Bulldozer 100-150 HP",
+        "koef_sumber": "tabel",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 1,
+          "asumsi": {
+            "jam": 1
+          }
+        },
+        "catatan": "1 jam sewa dari HSD Permen"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 805350.51
+  },
+  {
+    "kode_ahsp": "9.1.(8)",
+    "nama": "Motor Grader min 100 PK",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.13",
+        "nama": "Motor Grader >100 HP",
+        "koef_sumber": "tabel",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 1,
+          "asumsi": {
+            "jam": 1
+          }
+        },
+        "catatan": "1 jam sewa dari HSD Permen"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 399118.79
+  },
+  {
+    "kode_ahsp": "9.1.(9)",
+    "nama": "Loader Roda Karet 1.0 - 1.6 M3",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.15",
+        "nama": "Wheel Loader 1.0-1.6 m3",
+        "koef_sumber": "tabel",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 1,
+          "asumsi": {
+            "jam": 1
+          }
+        },
+        "catatan": "1 jam sewa dari HSD Permen"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 290102.92
+  },
+  {
+    "kode_ahsp": "9.1.(10)",
+    "nama": "Loader Roda Berantai 75 - 100 PK",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.14",
+        "nama": "Track Loader 75-100 HP",
+        "koef_sumber": "tabel",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 1,
+          "asumsi": {
+            "jam": 1
+          }
+        },
+        "catatan": "1 jam sewa dari HSD Permen"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 419438.54
+  },
+  {
+    "kode_ahsp": "9.1.(11)",
+    "nama": "Alat Penggali (Excavator) 80 - 140 PK",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.10",
+        "nama": "Excavator 80-140 HP",
+        "koef_sumber": "tabel",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 1,
+          "asumsi": {
+            "jam": 1
+          }
+        },
+        "catatan": "1 jam sewa dari HSD Permen"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 546413.47
+  },
+  {
+    "kode_ahsp": "9.1.(12)",
+    "nama": "Crane 10 - 15 Ton",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.07",
+        "nama": "Crane 10-15 Ton",
+        "koef_sumber": "tabel",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 1,
+          "asumsi": {
+            "jam": 1
+          }
+        },
+        "catatan": "1 jam sewa dari HSD Permen"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 762054.02
+  },
+  {
+    "kode_ahsp": "9.1.(13)",
+    "nama": "Penggilas Roda Besi 6 - 9 Ton",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 497050.12
+  },
+  {
+    "kode_ahsp": "9.1.(14)",
+    "nama": "Penggilas Bervibrasi  5 - 8  Ton",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.19",
+        "nama": "Vibratory Roller 5-8 Ton",
+        "koef_sumber": "tabel",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 1,
+          "asumsi": {
+            "jam": 1
+          }
+        },
+        "catatan": "1 jam sewa dari HSD Permen"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 353768.97
+  },
+  {
+    "kode_ahsp": "9.1.(15)",
+    "nama": "Pemadat Bervibrasi 1.5 - 3.0 PK",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 99132.03
+  },
+  {
+    "kode_ahsp": "9.1.(16)",
+    "nama": "Penggilas Roda Karet 8 - 10 Ton",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.18",
+        "nama": "Tire Roller 8-10 Ton",
+        "koef_sumber": "tabel",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 1,
+          "asumsi": {
+            "jam": 1
+          }
+        },
+        "catatan": "1 jam sewa dari HSD Permen"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 712136.59
+  },
+  {
+    "kode_ahsp": "9.1.(17)",
+    "nama": "Kompresor 4000 - 6500 Ltr/mnt",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.05",
+        "nama": "Compressor 4000-6500 L/m",
+        "koef_sumber": "tabel",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 1,
+          "asumsi": {
+            "jam": 1
+          }
+        },
+        "catatan": "1 jam sewa dari HSD Permen"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 191854.5
+  },
+  {
+    "kode_ahsp": "9.1.(18)",
+    "nama": "Mesin Pengaduk beton (Molen) 0.3 - 0.6 M3",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.06",
+        "nama": "Concrete Mixer 0.3-0.6 m3",
+        "koef_sumber": "tabel",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 1,
+          "asumsi": {
+            "jam": 1
+          }
+        },
+        "catatan": "1 jam sewa dari HSD Permen"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 113290.43
+  },
+  {
+    "kode_ahsp": "9.1.(19)",
+    "nama": "Pompa Air 70 - 100 mm",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.22",
+        "nama": "Water Pump 70-100 mm",
+        "koef_sumber": "tabel",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 1,
+          "asumsi": {
+            "jam": 1
+          }
+        },
+        "catatan": "1 jam sewa dari HSD Permen"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 75533.13
+  },
+  {
+    "kode_ahsp": "9.1.(20)",
+    "nama": "Jack Hammer",
+    "bidang": "bina-marga",
+    "divisi": 9,
+    "sub_divisi": "9.1",
+    "satuan_bayar": "jam",
+    "volume_state_bayar": "bank",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "sub_ahsp": [],
+    "tenaga_kerja": [],
+    "bahan": [],
+    "peralatan": [
+      {
+        "ref": "E.26",
+        "nama": "Jack Hammer",
+        "koef_sumber": "tabel",
+        "mode_biaya": "sewa",
+        "volume_state": null,
+        "variabel_input": [],
+        "koef_referensi": {
+          "value": 1,
+          "asumsi": {
+            "jam": 1
+          }
+        },
+        "catatan": "1 jam sewa dari HSD Permen"
+      }
+    ],
+    "variabel": {},
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "Permen PUPR 1/2022",
+      "halaman": "D9(1)",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    },
+    "catatan_umum": [
+      "Item Pekerjaan Harian — harga satuan per Jam langsung dari HSD/upah"
+    ],
+    "hsp_referensi": 70526.78
+  }
+]

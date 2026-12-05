@@ -381,6 +381,12 @@
                                 <button class="btn btn-secondary btn-sm" id="btnUpdateResourceRate"><i
                                         class="fa-solid fa-floppy-disk"></i> Save Rate</button>
                             </div>
+                            <div class="ribbon-row">
+                                <select id="rateFileFormat" class="form-input form-input-sm" aria-label="Rate export format"><option value="csv">CSV</option><option value="json">JSON</option></select>
+                                <button class="btn btn-secondary btn-sm" id="btnExportRates">Export</button>
+                                <button class="btn btn-secondary btn-sm" id="btnImportRates">Import</button>
+                                <input type="file" id="rateImportFile" accept=".csv,.json,application/json,text/csv" hidden>
+                            </div>
                         </div>
                     </div>
 
@@ -1255,7 +1261,6 @@
                             <table class="qto-table" id="ahspDetailsTable" style="display: none;">
                                 <thead>
                                     <tr>
-                                        <th>Resource ID</th>
                                         <th>Category</th>
                                         <th>Resource Description</th>
                                         <th>Unit</th>

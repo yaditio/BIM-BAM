@@ -3032,6 +3032,7 @@ function renderBOQSummary() {
         return;
       }
       
+      const incomplete = boq.some(item => item.estimate_complete !== 1);
       let totalCost = 0;
       let laborCost = 0;
       let materialCost = 0;
@@ -3069,8 +3070,8 @@ function renderBOQSummary() {
             <td>${item.description}</td>
             <td><span style="font-weight: 500;">${qName}</span></td>
             <td style="text-align: right;"><strong style="color: var(--accent);">${item.quantity.toLocaleString(undefined, { maximumFractionDigits: 3 })}</strong> <span style="color: var(--text-muted); font-size: 11px;">${item.unit}</span></td>
-            <td style="text-align: right; font-family: monospace;">${formatIDR(item.unit_price)}</td>
-            <td style="text-align: right; font-family: monospace; font-weight: 600; color: var(--accent);">${formatIDR(item.total_price)}</td>
+            <td style="text-align: right; font-family: monospace;">${item.estimate_complete === 1 ? formatIDR(item.unit_price) : "Incomplete"}</td>
+            <td style="text-align: right; font-family: monospace; font-weight: 600; color: var(--accent);">${item.estimate_complete === 1 ? formatIDR(item.total_price) : "Incomplete"}</td>
             <td style="text-align: center;">
               <button class="btn btn-secondary" onclick="highlightBOQElements('${item.classification_code}')" style="padding: 2px 8px; font-size: 11px;">
                 <i class="fa-solid fa-eye"></i>
@@ -3080,12 +3081,12 @@ function renderBOQSummary() {
         `;
       }).join('');
 
-      document.getElementById('summaryTotalCost').innerText = formatIDR(totalCost);
-      document.getElementById('summaryLaborCost').innerText = formatIDR(laborCost);
-      document.getElementById('summaryMaterialCost').innerText = formatIDR(materialCost);
-      document.getElementById('summaryEquipmentCost').innerText = formatIDR(equipmentCost);
+      document.getElementById('summaryTotalCost').innerText = incomplete ? 'Incomplete (priced items: ' + formatIDR(totalCost) + ')' : formatIDR(totalCost);
+      document.getElementById('summaryLaborCost').innerText = incomplete ? 'Incomplete' : formatIDR(laborCost);
+      document.getElementById('summaryMaterialCost').innerText = incomplete ? 'Incomplete' : formatIDR(materialCost);
+      document.getElementById('summaryEquipmentCost').innerText = incomplete ? 'Incomplete' : formatIDR(equipmentCost);
 
-      updateBOQCharts(boq);
+      updateBOQCharts(incomplete ? [] : boq);
     });
 }
 
@@ -3657,6 +3658,11 @@ if (btnSaveRule) {
 }
 
 // AHSP Standard Library Tab
+function ahspSourceParts(analysis) {
+  const source = analysis.source_title || 'General';
+  const match = source.match(/^ahs-id \/ (.+) \/ ([^/]+)$/);
+  return match ? { catalog: `ahs-id / ${match[1]}`, code: match[2] } : { catalog: source, code: analysis.code };
+}
 let hasCatalogFilterListener = false;
 function renderAhspLibrary() {
   const tbody = document.getElementById('ahspTableBody');
@@ -3678,7 +3684,7 @@ function renderAhspLibrary() {
       
       // Update catalog dropdown
       if (filterSelect) {
-        const uniqueCatalogs = Array.from(new Set(analyses.map(a => a.source_title || 'General'))).sort();
+        const uniqueCatalogs = Array.from(new Set(analyses.map(a => ahspSourceParts(a).catalog))).sort();
         const prevVal = filterSelect.value;
         filterSelect.innerHTML = '<option value="">-- All Catalogs --</option>';
         uniqueCatalogs.forEach(cat => {
@@ -3707,14 +3713,14 @@ function filterAhspLibraryTable() {
   
   let filtered = activeAHSP || [];
   if (selectedCatalog) {
-    filtered = filtered.filter(a => (a.source_title || 'General') === selectedCatalog);
+    filtered = filtered.filter(a => ahspSourceParts(a).catalog === selectedCatalog);
   }
   
   tbody.innerHTML = filtered.map(a => `
     <tr style="cursor: pointer;" onclick="showAHSPDetails('${a.code}')">
-      <td><strong style="color: var(--accent);">${a.code}</strong></td>
-      <td>${a.classification_code}</td>
-      <td style="font-size: 11px; color: var(--text-muted); max-width: 150px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" title="${a.source_title || 'General'}">${a.source_title || 'General'}</td>
+      <td><strong style="color: var(--accent);">${ahspSourceParts(a).code}</strong></td>
+      <td>${a.classification_code === a.code ? ahspSourceParts(a).code : a.classification_code}</td>
+      <td style="font-size: 11px; color: var(--text-muted); max-width: 150px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" title="${ahspSourceParts(a).catalog}">${ahspSourceParts(a).catalog}</td>
       <td>${a.description}</td>
     </tr>
   `).join('');
@@ -3731,9 +3737,10 @@ function updateRuleClassCodeSelect(filteredAnalyses) {
   filteredAnalyses.forEach(a => {
     const opt = document.createElement('option');
     opt.value = a.code;
-    opt.textContent = a.classification_code !== a.code 
-      ? `${a.code} (${a.classification_code}) - ${a.description}` 
-      : `${a.code} - ${a.description}`;
+    const displayCode = ahspSourceParts(a).code;
+    opt.textContent = a.classification_code !== a.code
+      ? `${displayCode} (${a.classification_code}) - ${a.description}`
+      : `${displayCode} - ${a.description}`;
     select.appendChild(opt);
   });
   
@@ -3748,7 +3755,7 @@ window.showAHSPDetails = function(code) {
   if (!ana) return;
   
   window.activeAnalysisCode = code;
-  document.getElementById('ahspDetailsHeader').innerText = `Breakdown for ${ana.code}`;
+  document.getElementById('ahspDetailsHeader').innerText = `Breakdown for ${ahspSourceParts(ana).code}`;
   
   const addForm = document.getElementById('addAhspDetailForm');
   if (addForm) addForm.style.display = 'flex';
@@ -3759,7 +3766,7 @@ window.showAHSPDetails = function(code) {
       .then(r => r.json())
       .then(prices => {
         resourceSelect.innerHTML = prices.map(p => `
-          <option value="${p.resource_id}">${p.resource_id} - ${p.description} (${p.unit})</option>
+          <option value="${p.resource_id}">${p.description} (${p.unit})</option>
         `).join('');
       });
   }
@@ -3769,22 +3776,22 @@ window.showAHSPDetails = function(code) {
   
   let totalCost = 0;
   tbody.innerHTML = ana.details.map(d => {
-    const rowCost = d.coefficient * d.waste_factor * d.price;
+    const rowComplete = [d.coefficient, d.waste_factor, d.price].every(v => v != null && Number.isFinite(v) && v >= 0);
+    const rowCost = rowComplete ? d.coefficient * d.waste_factor * d.price : null;
     totalCost += rowCost;
     return `
       <tr data-detail-id="${d.id}">
-        <td><strong>${d.resource_id}</strong></td>
         <td>${d.category}</td>
         <td>${d.description}</td>
         <td>${d.unit}</td>
         <td>
-          <input type="number" step="any" class="dt-coef-input" data-detail-id="${d.id}" value="${d.coefficient}" style="width: 70px; padding: 2px; text-align: right; background: rgba(0,0,0,0.2); border: 1px solid var(--border-color); border-radius: 4px; color: var(--text-color); font-size: 11px;">
+          <input type="number" step="any" class="dt-coef-input" data-detail-id="${d.id}" value="${d.coefficient ?? ""}" style="width: 70px; padding: 2px; text-align: right; background: rgba(0,0,0,0.2); border: 1px solid var(--border-color); border-radius: 4px; color: var(--text-color); font-size: 11px;">
         </td>
         <td>
-          <input type="number" step="any" class="dt-waste-input" data-detail-id="${d.id}" value="${d.waste_factor || 1.0}" style="width: 60px; padding: 2px; text-align: right; background: rgba(0,0,0,0.2); border: 1px solid var(--border-color); border-radius: 4px; color: var(--text-color); font-size: 11px;">
+          <input type="number" step="any" class="dt-waste-input" data-detail-id="${d.id}" value="${d.waste_factor ?? ""}" style="width: 60px; padding: 2px; text-align: right; background: rgba(0,0,0,0.2); border: 1px solid var(--border-color); border-radius: 4px; color: var(--text-color); font-size: 11px;">
         </td>
-        <td style="text-align: right; font-family: monospace;">${formatIDR(d.price)}</td>
-        <td style="text-align: right; font-family: monospace; color: var(--accent);">${formatIDR(rowCost)}</td>
+        <td style="text-align: right; font-family: monospace;">${d.price == null ? "Missing price" : formatIDR(d.price)}</td>
+        <td style="text-align: right; font-family: monospace; color: var(--accent);">${rowCost == null ? "Incomplete" : formatIDR(rowCost)}</td>
         <td style="text-align: center;">
           <button class="btn btn-secondary danger" onclick="deleteAhspDetail('${d.id}')" style="padding: 2px 6px; font-size: 10px;"><i class="fa-solid fa-trash"></i></button>
         </td>
@@ -3792,11 +3799,12 @@ window.showAHSPDetails = function(code) {
     `;
   }).join('');
   
-  const finalUnitPrice = totalCost * (1.0 + (ana.overhead_factor || 0.10));
+  const complete = ana.details.length > 0 && ana.details.every(d => [d.coefficient, d.waste_factor, d.price].every(v => v != null && Number.isFinite(v) && v >= 0));
+  const finalUnitPrice = totalCost * (1.0 + (ana.overhead_factor ?? 0.10));
   
   document.getElementById('ahspDetailsTable').style.display = 'table';
   document.getElementById('ahspDetailsSummary').style.display = 'block';
-  document.getElementById('ahspCalculatedUnitPrice').innerText = `Derived Unit Price: ${formatIDR(finalUnitPrice)} / unit`;
+  document.getElementById('ahspCalculatedUnitPrice').innerText = complete ? `Derived Unit Price: ${formatIDR(finalUnitPrice)} / unit` : "Incomplete: missing breakdown, coefficient, waste factor, or regional price";
   
   tbody.querySelectorAll('.dt-coef-input, .dt-waste-input').forEach(input => {
     input.addEventListener('change', (e) => {
@@ -3898,14 +3906,18 @@ if (boqRegionSelect) {
   });
 }
 
+function isRateCategory(row) {
+  return ['Labor', 'Equipment', 'Material'].includes(row.category);
+}
+
 function reloadResourceRatesDropdown() {
   const select = document.getElementById('rateResourceSelect');
   if (!select) return;
   fetch(`/api/resource-prices?regionId=${window.selectedRegionId}`)
     .then(r => r.json())
     .then(prices => {
-      select.innerHTML = prices.map(p => `
-        <option value="${p.resource_id}" data-price="${p.price}">${p.description} (${p.unit}) - ${formatIDR(p.price)}</option>
+      select.innerHTML = prices.filter(isRateCategory).map(p => `
+        <option value="${p.resource_id}" data-price="${p.price ?? ""}">${p.description} (${p.unit}) - ${p.price == null ? "Missing price" : formatIDR(p.price)}</option>
       `).join('');
       updateResourcePriceInput();
     });
@@ -3917,7 +3929,7 @@ function updateResourcePriceInput() {
   if (select && priceInput) {
     const selectedOpt = select.options[select.selectedIndex];
     if (selectedOpt) {
-      priceInput.value = selectedOpt.dataset.price || 0;
+      priceInput.value = selectedOpt.dataset.price;
     }
   }
 }
@@ -3955,6 +3967,81 @@ if (btnUpdateResourceRate) {
     });
   });
 }
+
+const rateImportFile = document.getElementById('rateImportFile');
+document.getElementById('btnExportRates')?.addEventListener('click', async () => {
+  try {
+    const region = window.selectedRegionId || 'R-JKT';
+    const response = await fetch(`/api/resource-prices?regionId=${encodeURIComponent(region)}`);
+    if (!response.ok) throw new Error('Could not load resource rates.');
+    const rates = (await response.json()).filter(isRateCategory).map(({ resource_id, category, description, unit, price }) => ({ resource_id, category, description, unit, price: price ?? 0 }));
+    const format = document.getElementById('rateFileFormat').value;
+    const columns = ['resource_id', 'category', 'description', 'unit', 'price'];
+    const csvCell = value => `"${String(value ?? '').replace(/"/g, '""')}"`;
+    const content = format === 'json' ? JSON.stringify(rates, null, 2) : [columns.join(','), ...rates.map(row => columns.map(key => csvCell(row[key])).join(','))].join('\r\n');
+    const url = URL.createObjectURL(new Blob([content], { type: format === 'json' ? 'application/json' : 'text/csv;charset=utf-8' }));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `resource-rates-${region.replace(/[^\w-]/g, '_')}.${format}`;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  } catch (error) { alert(`Export failed: ${error.message}`); }
+});
+document.getElementById('btnImportRates')?.addEventListener('click', () => rateImportFile.click());
+rateImportFile?.addEventListener('change', async () => {
+  const file = rateImportFile.files[0];
+  if (!file) return;
+  try {
+    const content = await file.text();
+    let rows;
+    if (/\.json$/i.test(file.name)) rows = JSON.parse(content);
+    else if (/\.csv$/i.test(file.name)) {
+      const records = [];
+      let row = [], value = '', quoted = false, closed = false;
+      const input = content.replace(/^\uFEFF/, '');
+      for (let i = 0; i < input.length; i++) {
+        const char = input[i];
+        if (quoted) {
+          if (char === '"' && input[i + 1] === '"') { value += '"'; i++; }
+          else if (char === '"') { quoted = false; closed = true; }
+          else value += char;
+        } else if (char === '"' && !value && !closed) quoted = true;
+        else if (char === ',') { row.push(value); value = ''; closed = false; }
+        else if (char === '\n' || char === '\r') {
+          if (char === '\r' && input[i + 1] === '\n') i++;
+          row.push(value); records.push(row); row = []; value = ''; closed = false;
+        } else if (closed || char === '"') throw new Error('Invalid CSV quoting.');
+        else value += char;
+      }
+      if (quoted) throw new Error('Unclosed CSV quote.');
+      if (row.length || value || closed) { row.push(value); records.push(row); }
+      const headers = records.shift()?.map(header => header.trim());
+      if (!headers || !headers.includes('resource_id') || !headers.includes('price')) throw new Error('CSV must contain resource_id and price columns.');
+      rows = records.filter(record => record.some(cell => cell.trim())).map(record => {
+        if (record.length !== headers.length) throw new Error('CSV row has the wrong number of columns.');
+        return Object.fromEntries(headers.map((header, index) => [header, record[index]]));
+      });
+    } else throw new Error('Choose a CSV or JSON file.');
+    if (!Array.isArray(rows) || !rows.length) throw new Error('The file contains no rates.');
+    const rates = rows.map(row => {
+      if (!row || typeof row.resource_id !== 'string' || !row.resource_id.trim()) throw new Error('Each row needs a resource_id.');
+      const rawPrice = row.price ?? 0;
+      const price = typeof rawPrice === 'number' || typeof rawPrice === 'string' ? Number(rawPrice) : NaN;
+      if (!Number.isFinite(price) || price < 0) throw new Error('Prices must be non-negative numbers.');
+      return { resource_id: row.resource_id.trim(), price };
+    });
+    const region = window.selectedRegionId || 'R-JKT';
+    if (!confirm(`Import ${rates.length} rates into the selected region? Existing prices will be updated.`)) return;
+    const response = await fetch('/api/resource-prices/import', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ region_id: region, rates }) });
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.error || 'Import failed.');
+    reloadResourceRatesDropdown();
+    if (activeModel && region === (window.selectedRegionId || 'R-JKT')) triggerBOQGeneration(activeModel.id, region);
+    updateStatus(`Imported ${result.count} resource rates.`);
+    alert(`Imported ${result.count} resource rates.`);
+  } catch (error) { alert(`Import failed: ${error.message}`); }
+  finally { rateImportFile.value = ''; }
+});
 
 function triggerBOQGeneration(projectId, regionId) {
   fetch(`/api/projects/${projectId}/boq/generate`, {

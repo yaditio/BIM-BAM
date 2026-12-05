@@ -1,0 +1,26 @@
+{
+  "source_id": "se-binkon-47-2026-cipta-karya",
+  "title": "Cipta Karya — SE Binkon 47/2026",
+  "jenis": "surat_edaran",
+  "penerbit": "Direktorat Jenderal Bina Konstruksi — Kementerian PUPR",
+  "item_count": 1289,
+  "bidang": "cipta-karya",
+  "lampiran": "VI",
+  "regulation_slug": "se-binkon-47-2026",
+  "download_id": "10904",
+  "portal_download_note": "download_id = ID unduhan lampiran PDF di binakonstruksi.pu.go.id (SDM), bukan kode AHSP.",
+  "compatible_hsd": [
+    "hsd-kaltim-2025",
+    "hsd-jabar-2025",
+    "hsd-papua-2025",
+    "hsd-jakarta-2026"
+  ],
+  "verification_tier": "auto-extracted",
+  "verification_note": "Koefisien dari PDF lampiran nasional via Docling (hsp-linked). Subset kode yang cocok dengan HSP portal DCKTRP mendapat harga_satuan_ref komponen (exemplar DKI); sisanya 0.",
+  "sumber": {
+    "label": "SE Dirjen Binkon No. 47/SE/Dk/2026",
+    "dokumen_url": "https://binakonstruksi.pu.go.id/produk/produk-hukum/surat-edaran-direktur-jenderal-bina-konstruksi-nomor-47-se-dk-2026/",
+    "dokumen_pencarian_url": "https://jdih.pu.go.id/",
+    "portal_url": null
+  }
+}

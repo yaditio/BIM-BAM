@@ -1123,7 +1123,7 @@ app.get('/api/resource-prices', (req, res) => {
   try {
     const regionId = req.query.regionId || 'R-JKT';
     const prices = db.query(`
-      SELECT p.id, r.id as resource_id, r.category, r.description, r.unit, COALESCE(p.price, 0) as price
+      SELECT p.id, r.id as resource_id, r.category, r.description, r.unit, p.price as price
       FROM resources r
       LEFT JOIN resource_prices p ON r.id = p.resource_id AND p.region_id = ?
     `, [regionId]);
@@ -1133,9 +1133,30 @@ app.get('/api/resource-prices', (req, res) => {
   }
 });
 
+app.post('/api/resource-prices/import', (req, res) => {
+  const { region_id, rates } = req.body || {};
+  if (typeof region_id !== 'string' || !Array.isArray(rates) || !rates.length) return res.status(400).json({ error: 'A region and non-empty rates array are required.' });
+  try {
+    if (!db.get('SELECT id FROM regions WHERE id = ?', [region_id])) return res.status(400).json({ error: 'Unknown region.' });
+    const seen = new Set();
+    for (const row of rates) {
+      if (!row || typeof row.resource_id !== 'string' || !row.resource_id || typeof row.price !== 'number' || !Number.isFinite(row.price) || row.price < 0 || seen.has(row.resource_id)) return res.status(400).json({ error: 'Each resource must have a unique ID and a non-negative numeric price.' });
+      if (!db.get('SELECT id FROM resources WHERE id = ?', [row.resource_id])) return res.status(400).json({ error: `Unknown resource: ${row.resource_id}` });
+      seen.add(row.resource_id);
+    }
+    db.transaction(() => {
+      for (const row of rates) db.run(`INSERT INTO resource_prices (id, resource_id, region_id, price, effective_date)
+        VALUES (?, ?, ?, ?, date('now')) ON CONFLICT(resource_id, region_id) DO UPDATE SET price=excluded.price, effective_date=date('now')`,
+        [`${region_id}-${row.resource_id}`, row.resource_id, region_id, row.price]);
+    });
+    res.json({ success: true, count: rates.length });
+  } catch (e) { res.status(500).json({ error: e.message }); }
+});
+
 app.post('/api/resource-prices', (req, res) => {
   try {
     const { resource_id, region_id, price } = req.body;
+    if (!resource_id || !region_id || typeof price !== "number" || !Number.isFinite(price) || price < 0) return res.status(400).json({ error: "A non-negative price and valid resource and region are required." });
     const priceId = `${region_id}-${resource_id}`;
     db.run(`
       INSERT INTO resource_prices (id, resource_id, region_id, price, effective_date)
@@ -1155,21 +1176,18 @@ app.get('/api/ahsp', (req, res) => {
   try {
     const regionId = req.query.regionId || 'R-JKT';
     const analyses = db.query("SELECT * FROM ahsp_analyses");
-    const result = [];
-    for (const ana of analyses) {
-      const details = db.query(`
-        SELECT d.*, r.description, r.unit, r.category, COALESCE(p.price, 0) as price
-        FROM ahsp_details d
-        JOIN resources r ON d.resource_id = r.id
-        LEFT JOIN resource_prices p ON r.id = p.resource_id AND p.region_id = ?
-        WHERE d.ahsp_code = ?
-      `, [regionId, ana.code]);
-      result.push({
-        ...ana,
-        details
-      });
+    const details = db.query(`
+      SELECT d.*, r.description, r.unit, CASE WHEN lower(trim(r.category)) = 'kg' THEN 'Material' ELSE r.category END AS category, p.price as price
+      FROM ahsp_details d
+      JOIN resources r ON d.resource_id = r.id
+      LEFT JOIN resource_prices p ON r.id = p.resource_id AND p.region_id = ?
+    `, [regionId]);
+    const byAnalysis = new Map();
+    for (const detail of details) {
+      if (!byAnalysis.has(detail.ahsp_code)) byAnalysis.set(detail.ahsp_code, []);
+      byAnalysis.get(detail.ahsp_code).push(detail);
     }
-    res.json(result);
+    res.json(analyses.map(ana => ({ ...ana, details: byAnalysis.get(ana.code) || [] })));
   } catch (e) {
     res.status(500).json({ error: e.message });
   }
@@ -1352,13 +1370,15 @@ app.post('/api/projects/:id/boq/generate', (req, res) => {
       }
     }
 
-    // 3. Clear existing BOQ items
-    db.run("DELETE FROM boq_items WHERE project_id = ?", [projectId]);
+
+
+    if (Object.keys(boqAccumulator).length === 0) return res.status(400).json({ error: "No matching quantities; existing BOQ was retained." });
 
     // 4. Calculate unit prices using AHSP and resource prices, then save BOQ rows
     const generatedBOQ = [];
     
     db.transaction(() => {
+      db.run("DELETE FROM boq_items WHERE project_id = ?", [projectId]);
       for (const [code, quantity] of Object.entries(boqAccumulator)) {
         const cleanCode = code.replace(/^AHSP-/, '');
         let classification = classifications.find(c => c.code === cleanCode) || classifications.find(c => c.code === code);
@@ -1378,23 +1398,21 @@ app.post('/api/projects/:id/boq/generate', (req, res) => {
         const ahspCodeToQuery = ahsp ? ahsp.code : (classification ? 'AHSP-' + classification.code : code);
 
         const details = db.query(`
-          SELECT d.coefficient, d.waste_factor, COALESCE(p.price, 0) as price
+          SELECT d.coefficient, d.waste_factor, p.price as price
           FROM ahsp_details d
           JOIN resources r ON d.resource_id = r.id
           LEFT JOIN resource_prices p ON r.id = p.resource_id AND p.region_id = ?
           WHERE d.ahsp_code = ? OR d.ahsp_code = ?
         `, [regionId, ahspCodeToQuery, code]);
 
-        if (details.length > 0) {
-          let resourceCostSum = 0.0;
-          for (const det of details) {
-            resourceCostSum += det.coefficient * det.waste_factor * det.price;
-          }
-          unitPrice = resourceCostSum * (1.0 + ((ahsp && ahsp.overhead_factor) || 0.10));
-        } else {
-          unitPrice = 12315710.0; 
+        const complete = !!ahsp && details.length > 0 && details.every(det =>
+          det.coefficient != null && Number.isFinite(det.coefficient) && det.coefficient >= 0 &&
+          det.waste_factor != null && Number.isFinite(det.waste_factor) && det.waste_factor >= 0 &&
+          det.price != null && Number.isFinite(det.price) && det.price >= 0);
+        if (complete) {
+          unitPrice = details.reduce((sum, det) => sum + det.coefficient * det.waste_factor * det.price, 0) *
+            (1 + (ahsp.overhead_factor ?? 0.10));
         }
-
         const boqItemId = `${projectId}-${code}`;
         const description = ahsp ? ahsp.description : (classification ? classification.description : code);
         
@@ -1411,9 +1429,9 @@ app.post('/api/projects/:id/boq/generate', (req, res) => {
         const sourceTitle = ahsp ? (ahsp.source_title || 'General') : (classification ? (classification.source_title || 'General') : 'General');
 
         db.run(`
-          INSERT OR REPLACE INTO boq_items (id, project_id, classification_code, description, quantity, unit, unit_price, total_price, source_title)
-          VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
-        `, [boqItemId, projectId, code, description, quantity, unit, unitPrice, totalPrice, sourceTitle]);
+          INSERT OR REPLACE INTO boq_items (id, project_id, classification_code, description, quantity, unit, unit_price, total_price, source_title, estimate_complete)
+          VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        `, [boqItemId, projectId, code, description, quantity, unit, unitPrice, totalPrice, sourceTitle, complete ? 1 : 0]);
 
         generatedBOQ.push({
           id: boqItemId,
@@ -1423,8 +1441,9 @@ app.post('/api/projects/:id/boq/generate', (req, res) => {
           quantity_name: quantityName,
           quantity,
           unit,
-          unit_price: unitPrice,
-          total_price: totalPrice,
+          estimate_complete: complete ? 1 : 0,
+          unit_price: complete ? unitPrice : null,
+          total_price: complete ? totalPrice : null,
           source_title: sourceTitle,
           elements: Array.from(boqElementMappings[code] || [])
         });
@@ -1587,10 +1606,11 @@ app.get('/api/projects/:id/boq', (req, res) => {
 
       return {
         ...item,
+        unit_price: item.estimate_complete === 1 ? item.unit_price : null,
         quantity: finalQty,
         unit: finalUnit,
         quantity_name: finalQName,
-        total_price: finalTotalPrice,
+        total_price: item.estimate_complete === 1 ? finalTotalPrice : null,
         elements: matchedGuids
       };
     });

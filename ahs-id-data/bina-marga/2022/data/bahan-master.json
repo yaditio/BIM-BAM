@@ -1,0 +1,1902 @@
+{
+  "version": "1.0.0",
+  "sumber": "Permen PUPR 1/2022",
+  "items": [
+    {
+      "kode": "M.01b",
+      "nama": "Pasir Pasang (AC-WC, Mortar)",
+      "satuan": "M3",
+      "harga": 214700
+    },
+    {
+      "kode": "M.01a",
+      "nama": "Pasir Kasar (Beton, Lapis Drainase)",
+      "satuan": "M3",
+      "harga": 254600
+    },
+    {
+      "kode": "M.01c",
+      "nama": "Pasir Halus (HRS)",
+      "satuan": "M3",
+      "harga": 214700
+    },
+    {
+      "kode": "M.01d",
+      "nama": "Pasir Urug",
+      "satuan": "M3",
+      "harga": 202200
+    },
+    {
+      "kode": "M.02",
+      "nama": "Batu Kali",
+      "satuan": "M3",
+      "harga": 195100
+    },
+    {
+      "kode": "M.03",
+      "nama": "Agregat Pecah Kasar",
+      "satuan": "M3",
+      "harga": 239440.4886151178
+    },
+    {
+      "kode": "M.04",
+      "nama": "Boulder (Berangkal)",
+      "satuan": "M3",
+      "harga": 193100
+    },
+    {
+      "kode": "M.05",
+      "nama": "F i l l e r (non semen) (limestone dust, kapur padam, dolomit, fly ash)",
+      "satuan": "Kg",
+      "harga": 700
+    },
+    {
+      "kode": "M.06",
+      "nama": "Batu Belah",
+      "satuan": "M3",
+      "harga": 195100
+    },
+    {
+      "kode": "M.07",
+      "nama": "Gravel / Kerakal / Koral",
+      "satuan": "M3",
+      "harga": 200100
+    },
+    {
+      "kode": "M.08",
+      "nama": "Bahan Timbunan Biasa (Tanah Urug)",
+      "satuan": "M3",
+      "harga": 134900
+    },
+    {
+      "kode": "M.09",
+      "nama": "Bahan Timbunan Pilihan",
+      "satuan": "M3",
+      "harga": 143700
+    },
+    {
+      "kode": "M.10",
+      "nama": "Aspal 60/70",
+      "satuan": "Kg",
+      "harga": 7032.258064516129
+    },
+    {
+      "kode": "M.11",
+      "nama": "Kerosen / Minyak Tanah",
+      "satuan": "Ltr",
+      "harga": 20000
+    },
+    {
+      "kode": "M.12",
+      "nama": "Semen / PC  (kg)",
+      "satuan": "Kg",
+      "harga": 1440
+    },
+    {
+      "kode": "M.13",
+      "nama": "Silica Fume (powder)",
+      "satuan": "Kg",
+      "harga": 18300
+    },
+    {
+      "kode": "M.14",
+      "nama": "Kawat Beton",
+      "satuan": "Kg",
+      "harga": 25000
+    },
+    {
+      "kode": "M.15",
+      "nama": "Kawat Bronjong",
+      "satuan": "Kg",
+      "harga": 22000
+    },
+    {
+      "kode": "M.16",
+      "nama": "Besi Siku",
+      "satuan": "Kg",
+      "harga": 15000
+    },
+    {
+      "kode": "M.16a",
+      "nama": "S i r t u (4 ≤ PI ≤10 ; LL ≤ 35 %)",
+      "satuan": "M3",
+      "harga": 188600
+    },
+    {
+      "kode": "M.16b",
+      "nama": "S i r t u (4 ≤ PI ≤15 ; LL ≤ 35 %)",
+      "satuan": "M3",
+      "harga": 188600
+    },
+    {
+      "kode": "M.17a",
+      "nama": "Cat Marka (Non Thermoplas)",
+      "satuan": "Kg",
+      "harga": 22500
+    },
+    {
+      "kode": "M.17b",
+      "nama": "Cat Marka (Thermoplastic)",
+      "satuan": "Kg",
+      "harga": 27500
+    },
+    {
+      "kode": "M.18",
+      "nama": "P a k u",
+      "satuan": "Kg",
+      "harga": 36000
+    },
+    {
+      "kode": "M.19",
+      "nama": "Kayu Perancah",
+      "satuan": "M3",
+      "harga": 2750000
+    },
+    {
+      "kode": "M.20",
+      "nama": "B e n s i n",
+      "satuan": "Ltr",
+      "harga": 10000
+    },
+    {
+      "kode": "M.21",
+      "nama": "S o l a r",
+      "satuan": "Ltr",
+      "harga": 14000
+    },
+    {
+      "kode": "M.22",
+      "nama": "Minyak Pelumas / Oli",
+      "satuan": "Ltr",
+      "harga": 43500
+    },
+    {
+      "kode": "M.23",
+      "nama": "Geotextile Filter Kelas 2",
+      "satuan": "M2",
+      "harga": 46717
+    },
+    {
+      "kode": "M.24",
+      "nama": "Poliurerhane foam raw material",
+      "satuan": "Kg",
+      "harga": 178473
+    },
+    {
+      "kode": "M.25",
+      "nama": "Pipa Porous diameter 4\"",
+      "satuan": "M'",
+      "harga": 40000
+    },
+    {
+      "kode": "M.26",
+      "nama": "Agegat Kelas A",
+      "satuan": "M3",
+      "harga": 267909.8577338144
+    },
+    {
+      "kode": "M.27",
+      "nama": "Agegat Kelas B",
+      "satuan": "M3",
+      "harga": 245694.6046069244
+    },
+    {
+      "kode": "M.29",
+      "nama": "Agegat Kelas S",
+      "satuan": "M3",
+      "harga": 245694.6046069244
+    },
+    {
+      "kode": "M.38",
+      "nama": "Lapis Drainase",
+      "satuan": "M3",
+      "harga": 283301.9084092434
+    },
+    {
+      "kode": "M.30",
+      "nama": "Aspal Emulsi Modifikasi Polimer 1h",
+      "satuan": "Liter",
+      "harga": 12300
+    },
+    {
+      "kode": "M.31",
+      "nama": "Aspal Emulsi",
+      "satuan": "Kg",
+      "harga": 8303.734988736489
+    },
+    {
+      "kode": "M.32",
+      "nama": "Lem Kayu",
+      "satuan": "Kg",
+      "harga": 14750
+    },
+    {
+      "kode": "M.33",
+      "nama": "Thinner",
+      "satuan": "Ltr",
+      "harga": 12000
+    },
+    {
+      "kode": "M.34",
+      "nama": "Glass Bead",
+      "satuan": "Kg",
+      "harga": 185999
+    },
+    {
+      "kode": "M.35a",
+      "nama": "Rambu (Eng. Grade) - Jalan Nasional Kelas 1 Dia 90 mm",
+      "satuan": "Bh",
+      "harga": 276000
+    },
+    {
+      "kode": "M.35b",
+      "nama": "Rambu (High I. Grade) - Jalan Nasional Kelas 1 Dia 90 mm",
+      "satuan": "Bh",
+      "harga": 316500
+    },
+    {
+      "kode": "M.36",
+      "nama": "Rel Pengaman",
+      "satuan": "M'",
+      "harga": 2506400
+    },
+    {
+      "kode": "M.37",
+      "nama": "Beton Struktur Fc' 25 Mpa",
+      "satuan": "M3",
+      "harga": 2921487.7751876717
+    },
+    {
+      "kode": "M.39a",
+      "nama": "BjTP 280",
+      "satuan": "Kg",
+      "harga": 8369
+    },
+    {
+      "kode": "M.39b",
+      "nama": "BjTS 280",
+      "satuan": "Kg",
+      "harga": 9000
+    },
+    {
+      "kode": "M.40",
+      "nama": "Kapur",
+      "satuan": "M3",
+      "harga": 185000
+    },
+    {
+      "kode": "M.41",
+      "nama": "Chipping",
+      "satuan": "M3",
+      "harga": 239440.4886151178
+    },
+    {
+      "kode": "M.41",
+      "nama": "Chipping (kg)",
+      "satuan": "Kg",
+      "harga": 127.03761068289357
+    },
+    {
+      "kode": "M.42",
+      "nama": "Performed joint sealent",
+      "satuan": "M'",
+      "harga": 24723
+    },
+    {
+      "kode": "M.43",
+      "nama": "Pemantul Cahaya (Reflector)",
+      "satuan": "Bh",
+      "harga": null
+    },
+    {
+      "kode": "M.44",
+      "nama": "Geotextile stabilisator Kelas 1",
+      "satuan": "M2",
+      "harga": 58700
+    },
+    {
+      "kode": "M.45",
+      "nama": "Aspal Modifikasi PG 76",
+      "satuan": "Kg.",
+      "harga": 13700
+    },
+    {
+      "kode": "M.46",
+      "nama": "Baja Bergelombang",
+      "satuan": "Kg",
+      "harga": 11500
+    },
+    {
+      "kode": "M.47",
+      "nama": "Beton Fc' 10 MPa",
+      "satuan": "M3",
+      "harga": 2557029.289198098
+    },
+    {
+      "kode": "M.48",
+      "nama": "Baja Struktur Grade 240 (Kuat Leleh 240 MPa)",
+      "satuan": "Kg",
+      "harga": 13000
+    },
+    {
+      "kode": "M.49",
+      "nama": "Baja Struktur Baja Grade 250 (Kuat Leleh 250 Mpa)",
+      "satuan": "Kg",
+      "harga": 13500
+    },
+    {
+      "kode": "M.50",
+      "nama": "Tiang Pancang Beton Pratekan",
+      "satuan": "M3",
+      "harga": 423957.93
+    },
+    {
+      "kode": "M.51",
+      "nama": "Kawat Las",
+      "satuan": "Dos",
+      "harga": 70000
+    },
+    {
+      "kode": "M.52",
+      "nama": "Pipa Baja",
+      "satuan": "Kg",
+      "harga": 15000
+    },
+    {
+      "kode": "M.53",
+      "nama": "Baja Grade 345 (Kuat Leleh 345 Mpa)",
+      "satuan": "Kg",
+      "harga": 14000
+    },
+    {
+      "kode": "M.54",
+      "nama": "Baja Grade 485 (Kuat Leleh 485 Mpa)",
+      "satuan": "Kg",
+      "harga": 14500
+    },
+    {
+      "kode": "M.55",
+      "nama": "Asbuton Halus",
+      "satuan": "Ton",
+      "harga": null
+    },
+    {
+      "kode": "M.56",
+      "nama": "PVD (Prefabricated Vertical Drains)",
+      "satuan": "M'",
+      "harga": null
+    },
+    {
+      "kode": "M.57a",
+      "nama": "BjTS 420A",
+      "satuan": "Kg",
+      "harga": 9800
+    },
+    {
+      "kode": "M.57b",
+      "nama": "BjTS 420B",
+      "satuan": "Kg",
+      "harga": 9831
+    },
+    {
+      "kode": "M.57c",
+      "nama": "BjTS 520",
+      "satuan": "Kg",
+      "harga": 9902
+    },
+    {
+      "kode": "M.57d",
+      "nama": "BjTS 550",
+      "satuan": "Kg",
+      "harga": 10943
+    },
+    {
+      "kode": "M.57e",
+      "nama": "BjTS 700",
+      "satuan": "Kg",
+      "harga": 10804
+    },
+    {
+      "kode": "M.89",
+      "nama": "PHD (Prefabricated Horizontal Drains), lebar 10 cm",
+      "satuan": "M'",
+      "harga": null
+    },
+    {
+      "kode": "M.58a",
+      "nama": "Geotextile separator Kelas 1",
+      "satuan": "M2",
+      "harga": 35867
+    },
+    {
+      "kode": "M.58b",
+      "nama": "Geotextile separator Kelas 2",
+      "satuan": "M2",
+      "harga": 46717
+    },
+    {
+      "kode": "M.58c",
+      "nama": "Geotextile separator Kelas 3",
+      "satuan": "M2",
+      "harga": 48978
+    },
+    {
+      "kode": "M.59",
+      "nama": "Beton Struktur Fc' 30 MPa",
+      "satuan": "M3",
+      "harga": 3054382.9142484516
+    },
+    {
+      "kode": "M.60",
+      "nama": "Beton Struktur Fc' 15 MPa",
+      "satuan": "M3",
+      "harga": 2669617.254673022
+    },
+    {
+      "kode": "M.61",
+      "nama": "Cerucuk",
+      "satuan": "M",
+      "harga": 15000
+    },
+    {
+      "kode": "M.62",
+      "nama": "-",
+      "satuan": "-",
+      "harga": null
+    },
+    {
+      "kode": "M.63",
+      "nama": "Terpal 100 m x 2 m",
+      "satuan": "Rol",
+      "harga": null
+    },
+    {
+      "kode": "M.64",
+      "nama": "Paku Jalan Memantul Bulat",
+      "satuan": "buah",
+      "harga": 75000
+    },
+    {
+      "kode": "M.65",
+      "nama": "-",
+      "satuan": "buah",
+      "harga": null
+    },
+    {
+      "kode": "M.66",
+      "nama": "Anti strpping agent",
+      "satuan": "Kg",
+      "harga": 80000
+    },
+    {
+      "kode": "M.67",
+      "nama": "Sealant jenis Crack seal elastis",
+      "satuan": "Kg",
+      "harga": null
+    },
+    {
+      "kode": "M.68",
+      "nama": "Beton Struktur Fc' 50 MPa",
+      "satuan": "M3",
+      "harga": 3280395.5333475615
+    },
+    {
+      "kode": "M.69",
+      "nama": "Beton Struktur Fc' 40 MPa",
+      "satuan": "M3",
+      "harga": 3117571.440010132
+    },
+    {
+      "kode": "M.70",
+      "nama": "Ducting (Kabel prestress)",
+      "satuan": "M'",
+      "harga": null
+    },
+    {
+      "kode": "M.71",
+      "nama": "Ducting (Strand prestress)",
+      "satuan": "M'",
+      "harga": null
+    },
+    {
+      "kode": "M.72",
+      "nama": "Beton Fc' 35 MPa",
+      "satuan": "M3",
+      "harga": 3046394.3263605614
+    },
+    {
+      "kode": "M.73",
+      "nama": "Multipleks 12 mm",
+      "satuan": "Lbr",
+      "harga": 150850
+    },
+    {
+      "kode": "M.74a",
+      "nama": "Elastomer jenis 1 ukuran 350 x 300 x 36 mm",
+      "satuan": "buah",
+      "harga": 385500
+    },
+    {
+      "kode": "M.74b",
+      "nama": "Elastomer jenis 2 ukuran 400 x 350 x 39 mm",
+      "satuan": "buah",
+      "harga": 650000
+    },
+    {
+      "kode": "M.74c",
+      "nama": "Elastomer jenis 3 ukuran 450 x 400 x 45 mm",
+      "satuan": "buah",
+      "harga": 838000
+    },
+    {
+      "kode": "M.75d",
+      "nama": "Expansion Tipe Joint Asphaltic Plug",
+      "satuan": "M",
+      "harga": 1000000
+    },
+    {
+      "kode": "M.75e",
+      "nama": "Expansion Join Tipe Rubber",
+      "satuan": "M",
+      "harga": 1200000
+    },
+    {
+      "kode": "M.75f",
+      "nama": "Expansion Join Baja Siku",
+      "satuan": "M",
+      "harga": 275000
+    },
+    {
+      "kode": "M.76",
+      "nama": "Agregat 14 mm - 20 mm",
+      "satuan": "Zak",
+      "harga": 150000
+    },
+    {
+      "kode": "M.77",
+      "nama": "Agregat 14 mm - 20 mm",
+      "satuan": "Kg",
+      "harga": 3750
+    },
+    {
+      "kode": "M.78",
+      "nama": "Paving Block",
+      "satuan": "M2",
+      "harga": 132000
+    },
+    {
+      "kode": "M.79",
+      "nama": "Mini Timber Pile",
+      "satuan": "M",
+      "harga": 27000
+    },
+    {
+      "kode": "M.80",
+      "nama": "-",
+      "satuan": "-",
+      "harga": null
+    },
+    {
+      "kode": "M.81",
+      "nama": "Strip Bearing",
+      "satuan": "Buah",
+      "harga": 229500
+    },
+    {
+      "kode": "M.82",
+      "nama": "Joint Socket Pile 35x35",
+      "satuan": "Set",
+      "harga": null
+    },
+    {
+      "kode": "M.83",
+      "nama": "Joint Socket Pile 16x16x16",
+      "satuan": "Set",
+      "harga": null
+    },
+    {
+      "kode": "M.84",
+      "nama": "Mikro Pile 16x16x16",
+      "satuan": "M1",
+      "harga": null
+    },
+    {
+      "kode": "M.85",
+      "nama": "Matras Concrete",
+      "satuan": "Buah",
+      "harga": null
+    },
+    {
+      "kode": "M.86",
+      "nama": "Assetilline",
+      "satuan": "Botol",
+      "harga": null
+    },
+    {
+      "kode": "M.87",
+      "nama": "Oxygen",
+      "satuan": "Botol",
+      "harga": null
+    },
+    {
+      "kode": "M.88",
+      "nama": "Batu Bara",
+      "satuan": "Kg",
+      "harga": null
+    },
+    {
+      "kode": "M.24a",
+      "nama": "Pipa Galvanis Dia 3\"",
+      "satuan": "M",
+      "harga": 68333
+    },
+    {
+      "kode": "M.24b",
+      "nama": "Pipa Galvanis Dia 1,5\"",
+      "satuan": "M",
+      "harga": null
+    },
+    {
+      "kode": "M.91",
+      "nama": "Agregat Pecah Mesin 0-5 mm",
+      "satuan": "M3",
+      "harga": 239440.4886151178
+    },
+    {
+      "kode": "M.92",
+      "nama": "Agregat Pecah Mesin 5-10 & 10-20 mm",
+      "satuan": "M3",
+      "harga": 239440.4886151178
+    },
+    {
+      "kode": "M.93",
+      "nama": "Agregat Pecah Mesin 20-30 mm",
+      "satuan": "M3",
+      "harga": 239440.4886151178
+    },
+    {
+      "kode": "M.94",
+      "nama": "Joint Sealent",
+      "satuan": "Kg",
+      "harga": 34100
+    },
+    {
+      "kode": "M.95",
+      "nama": "Cat Anti Karat",
+      "satuan": "Kg",
+      "harga": 35750
+    },
+    {
+      "kode": "M.96",
+      "nama": "Expansion Cap",
+      "satuan": "Kg",
+      "harga": 6050
+    },
+    {
+      "kode": "M.97",
+      "nama": "Plastik MembranePolytene 125 mikron",
+      "satuan": "M2",
+      "harga": 63200
+    },
+    {
+      "kode": "M.98",
+      "nama": "Curing Compound",
+      "satuan": "Ltr",
+      "harga": 38500
+    },
+    {
+      "kode": "M.99",
+      "nama": "-",
+      "satuan": "-",
+      "harga": null
+    },
+    {
+      "kode": "M.67a",
+      "nama": "Additive",
+      "satuan": "Kg",
+      "harga": 38500
+    },
+    {
+      "kode": "M.100",
+      "nama": "Casing Dia 800 mm",
+      "satuan": "M",
+      "harga": 24000
+    },
+    {
+      "kode": "M.101",
+      "nama": "Pasir Tailing",
+      "satuan": "M3",
+      "harga": null
+    },
+    {
+      "kode": "M.102",
+      "nama": "Polimer Latex",
+      "satuan": "Ltr",
+      "harga": 45000
+    },
+    {
+      "kode": "M.103",
+      "nama": "-",
+      "satuan": "-",
+      "harga": null
+    },
+    {
+      "kode": "M.104",
+      "nama": "Soda api, NaOh",
+      "satuan": "Kg",
+      "harga": null
+    },
+    {
+      "kode": "M.105",
+      "nama": "Ampelas",
+      "satuan": "Lembar",
+      "harga": null
+    },
+    {
+      "kode": "M.106",
+      "nama": "Sabun",
+      "satuan": "Kg",
+      "harga": null
+    },
+    {
+      "kode": "M.107",
+      "nama": "roller",
+      "satuan": "unit",
+      "harga": null
+    },
+    {
+      "kode": "M.108",
+      "nama": "sikat kawat",
+      "satuan": "unit",
+      "harga": null
+    },
+    {
+      "kode": "M.109",
+      "nama": "Rounded brush",
+      "satuan": "buah",
+      "harga": null
+    },
+    {
+      "kode": "M.110",
+      "nama": "wire brush",
+      "satuan": "buah",
+      "harga": null
+    },
+    {
+      "kode": "M.111",
+      "nama": "-",
+      "satuan": "",
+      "harga": null
+    },
+    {
+      "kode": "M.112",
+      "nama": "Elastomer  Sintetis 450 x 400 x 45 mm",
+      "satuan": "buah",
+      "harga": 300000
+    },
+    {
+      "kode": "M.113",
+      "nama": "Anchorage",
+      "satuan": "buah",
+      "harga": 255750
+    },
+    {
+      "kode": "M.114",
+      "nama": "- hidup",
+      "satuan": "buah",
+      "harga": 750000
+    },
+    {
+      "kode": "M.115",
+      "nama": "- mati",
+      "satuan": "buah",
+      "harga": 400000
+    },
+    {
+      "kode": "M.116",
+      "nama": "Kabel Prategang",
+      "satuan": "Kg",
+      "harga": 13288
+    },
+    {
+      "kode": "M.117",
+      "nama": "- Selongsong",
+      "satuan": "M'",
+      "harga": 98400
+    },
+    {
+      "kode": "M.118",
+      "nama": "- Baja Prategang",
+      "satuan": "Kg",
+      "harga": 13288
+    },
+    {
+      "kode": "M.119",
+      "nama": "- Grouting",
+      "satuan": "M2",
+      "harga": 6759.16
+    },
+    {
+      "kode": "M.120",
+      "nama": "Angkur Kabel Prategang, Tipe...............",
+      "satuan": "M2",
+      "harga": 17000
+    },
+    {
+      "kode": "M.121",
+      "nama": "Angkur Kabel Prategang, Tipe............",
+      "satuan": "buah",
+      "harga": 17000
+    },
+    {
+      "kode": "M.122",
+      "nama": "Baja Profil",
+      "satuan": "Kg",
+      "harga": 17000
+    },
+    {
+      "kode": "M.123",
+      "nama": "-",
+      "satuan": "-",
+      "harga": null
+    },
+    {
+      "kode": "M.124",
+      "nama": "-",
+      "satuan": "-",
+      "harga": null
+    },
+    {
+      "kode": "M.125",
+      "nama": "Cairan Perekat (Epoxy Resin)",
+      "satuan": "Kg",
+      "harga": 175000
+    },
+    {
+      "kode": "M.126",
+      "nama": "Epoxy Bahan Penutup (sealant)",
+      "satuan": "Kg",
+      "harga": 125000
+    },
+    {
+      "kode": "M.127",
+      "nama": "Alat Penyuntik Anti Gravitasi",
+      "satuan": "Buah",
+      "harga": 165000
+    },
+    {
+      "kode": "M.128",
+      "nama": "Polymer Mortar",
+      "satuan": "Kg",
+      "harga": 45000
+    },
+    {
+      "kode": "M.129",
+      "nama": "Anti Korosif Baja",
+      "satuan": "Kg",
+      "harga": 65500
+    },
+    {
+      "kode": "M.130",
+      "nama": "Acuan/multipleks",
+      "satuan": "M2",
+      "harga": 170000
+    },
+    {
+      "kode": "M.131",
+      "nama": "Coating anti UV min 100 mikron jenis PU (Poly Uretane) 0,25 ltr/m2",
+      "satuan": "Ltr",
+      "harga": 150000
+    },
+    {
+      "kode": "M.132",
+      "nama": "Pipa Galvanis Dia 8\"",
+      "satuan": "M",
+      "harga": 481250
+    },
+    {
+      "kode": "M.133",
+      "nama": "Pelat Baja",
+      "satuan": "Kg",
+      "harga": 17000
+    },
+    {
+      "kode": "M.134",
+      "nama": "Baut Angkur",
+      "satuan": "Kg",
+      "harga": 19425
+    },
+    {
+      "kode": "M.135",
+      "nama": "Retarder",
+      "satuan": "Kg'",
+      "harga": 13406
+    },
+    {
+      "kode": "M.136",
+      "nama": "Cat Galvanis",
+      "satuan": "Kg",
+      "harga": 92000
+    },
+    {
+      "kode": "M.137",
+      "nama": "Baut Mutu Tinggi A325 1\" x 3\"",
+      "satuan": "Buah",
+      "harga": 29465
+    },
+    {
+      "kode": "M.138",
+      "nama": "Baja Struktur Titik  leleh 2500 kg/cm2",
+      "satuan": "Kg",
+      "harga": null
+    },
+    {
+      "kode": "M.139",
+      "nama": "Baja Struktur Titik  leleh 2800 kg/cm2",
+      "satuan": "Kg",
+      "harga": null
+    },
+    {
+      "kode": "M.140",
+      "nama": "Baja Struktur Titik  leleh 3500 kg/cm2",
+      "satuan": "Kg",
+      "harga": null
+    },
+    {
+      "kode": "M.141",
+      "nama": "Bahan Grouting",
+      "satuan": "Kg",
+      "harga": 3004072
+    },
+    {
+      "kode": "M.142",
+      "nama": "Kayu Kelas 1",
+      "satuan": "M3",
+      "harga": 27500000
+    },
+    {
+      "kode": "M.143",
+      "nama": "Kerucut lalu lintas (rubber cone) tinggi 70 cm",
+      "satuan": "Buah",
+      "harga": 286000
+    },
+    {
+      "kode": "M.144",
+      "nama": "Timbunan/urugan Porous",
+      "satuan": "M3",
+      "harga": 291143.734635083
+    },
+    {
+      "kode": "M.145",
+      "nama": "Topi pelindung (Safety helmet)",
+      "satuan": "Buah",
+      "harga": 65000
+    },
+    {
+      "kode": "M.146",
+      "nama": "Pelindung mata (Goggles, Spectacles)",
+      "satuan": "Set",
+      "harga": 150000
+    },
+    {
+      "kode": "M.147",
+      "nama": "Tameng muka (Face shield)",
+      "satuan": "Buah",
+      "harga": 250000
+    },
+    {
+      "kode": "M.148",
+      "nama": "Masker selam (Breathing apparatus)",
+      "satuan": "Buah",
+      "harga": 5037500
+    },
+    {
+      "kode": "M.149",
+      "nama": "Pelindung telinga (Ear plug, ear nuff)",
+      "satuan": "Set",
+      "harga": 50000
+    },
+    {
+      "kode": "M.150",
+      "nama": "Pelindung pernafasan dan mulut (Masker)",
+      "satuan": "Buah",
+      "harga": 2000
+    },
+    {
+      "kode": "M.151",
+      "nama": "Sarungbtangan (Safety gloves)",
+      "satuan": "Set",
+      "harga": 5000
+    },
+    {
+      "kode": "M.152",
+      "nama": "Sepatu keselamatan (Safety shoes)",
+      "satuan": "Set",
+      "harga": 300000
+    },
+    {
+      "kode": "M.153",
+      "nama": "Penunjang seluruh tubuh (Full bodu harness)",
+      "satuan": "Buah",
+      "harga": 600000
+    },
+    {
+      "kode": "M.154",
+      "nama": "Jaket pelampung (Life vest)",
+      "satuan": "Buah",
+      "harga": 100000
+    },
+    {
+      "kode": "M.155",
+      "nama": "Rompi keselamatan (Safety vest)",
+      "satuan": "Buah",
+      "harga": 120000
+    },
+    {
+      "kode": "M.156",
+      "nama": "Celemek (Apron/coveralls)",
+      "satuan": "Buah",
+      "harga": 500000
+    },
+    {
+      "kode": "M.157a",
+      "nama": "Pelindung jatuh (Fall arrester)",
+      "satuan": "Buah",
+      "harga": 100000
+    },
+    {
+      "kode": "M.15b",
+      "nama": "Penahan jatuh (Harness)",
+      "satuan": "Buah",
+      "harga": 800000
+    },
+    {
+      "kode": "M.31a",
+      "nama": "Aspal Emulsi CSS-1 atau SS-1",
+      "satuan": "Liter",
+      "harga": 10500
+    },
+    {
+      "kode": "M.31b",
+      "nama": "Aspal Emulsi CRS-1 atau RS-1",
+      "satuan": "Liter",
+      "harga": 12300
+    },
+    {
+      "kode": "M.31c",
+      "nama": "Aspal Modifikasi PG 70",
+      "satuan": "Kg",
+      "harga": 12700
+    },
+    {
+      "kode": "M.31d",
+      "nama": "Aspal Emulsi Modifikasi Polimer 2h",
+      "satuan": "Liter",
+      "harga": 12300
+    },
+    {
+      "kode": "M.158",
+      "nama": "Serat Selulosa",
+      "satuan": "Kg",
+      "harga": 22500
+    },
+    {
+      "kode": "M.159",
+      "nama": "Zeolit",
+      "satuan": "Kg",
+      "harga": 6000
+    },
+    {
+      "kode": "M.160",
+      "nama": "Wax",
+      "satuan": "Kg",
+      "harga": 32085
+    },
+    {
+      "kode": "M.161",
+      "nama": "Asbuton B 5/20",
+      "satuan": "Kg",
+      "harga": 950
+    },
+    {
+      "kode": "M.162",
+      "nama": "CPHMA",
+      "satuan": "Ton",
+      "harga": 900000
+    },
+    {
+      "kode": "M.163",
+      "nama": "Asbuton B 50/20",
+      "satuan": "Kg",
+      "harga": 1000
+    },
+    {
+      "kode": "M.164",
+      "nama": "Aspal Emulsi Modifikasi Polimer 1h",
+      "satuan": "Liter",
+      "harga": 12300
+    },
+    {
+      "kode": "M.25a",
+      "nama": "Pipa Porus diameter 5\"",
+      "satuan": "M'",
+      "harga": 77000
+    },
+    {
+      "kode": "M.25b",
+      "nama": "Pipa Porus diameter 6\"",
+      "satuan": "M'",
+      "harga": 110000
+    },
+    {
+      "kode": "M.25c",
+      "nama": "Pipa Porus diameter 8\"",
+      "satuan": "M'",
+      "harga": 142500
+    },
+    {
+      "kode": "M.165",
+      "nama": "Backer rod 3/8 inci",
+      "satuan": "Kg",
+      "harga": 10833.333333333334
+    },
+    {
+      "kode": "M.166",
+      "nama": "Cairan Perekat (Epoxy Resin) 2 komponen",
+      "satuan": "Ltr",
+      "harga": 350000
+    },
+    {
+      "kode": "M.167",
+      "nama": "Alat pemadam api ringan (APAR)",
+      "satuan": "Buah",
+      "harga": 485000
+    },
+    {
+      "kode": "M.168",
+      "nama": "Sirine",
+      "satuan": "Buah",
+      "harga": 100000
+    },
+    {
+      "kode": "M.134",
+      "nama": "Bendera K3",
+      "satuan": "Buah",
+      "harga": 50000
+    },
+    {
+      "kode": "M.169",
+      "nama": "Lampu darurat (Emergency lamp)",
+      "satuan": "Buah",
+      "harga": 180000
+    },
+    {
+      "kode": "M.170",
+      "nama": "Air",
+      "satuan": "Liter",
+      "harga": 14.65
+    },
+    {
+      "kode": "M.171",
+      "nama": "Super plastiziser, maks 0,3 % Sm",
+      "satuan": "Kg",
+      "harga": 40000
+    },
+    {
+      "kode": "M.172",
+      "nama": "Tyfo S Priming",
+      "satuan": "ltr",
+      "harga": 425000
+    },
+    {
+      "kode": "M.173",
+      "nama": "Tyfo SEH51A",
+      "satuan": "ltr",
+      "harga": 800000
+    },
+    {
+      "kode": "M.174",
+      "nama": "Concrete Grouting Non srinkage HWR",
+      "satuan": "Kg",
+      "harga": 6759.162
+    },
+    {
+      "kode": "M.175",
+      "nama": "-",
+      "satuan": "-",
+      "harga": null
+    },
+    {
+      "kode": "M.176",
+      "nama": "Mortar semen cepat mengeras (RSC)",
+      "satuan": "Kg",
+      "harga": 4296.2962962962965
+    },
+    {
+      "kode": "M.177",
+      "nama": "Mortar pre-packed untuk stiching",
+      "satuan": "Kg",
+      "harga": 7100
+    },
+    {
+      "kode": "M.178",
+      "nama": "Termoplastik (sealant tuang panas)",
+      "satuan": "Kg",
+      "harga": 28985.000000000004
+    },
+    {
+      "kode": "M.179",
+      "nama": "Backer rod 1 1/6 inci",
+      "satuan": "M1",
+      "harga": 16554.861111111113
+    },
+    {
+      "kode": "M.180",
+      "nama": "Termoseting (sealant tuang dingin)",
+      "satuan": "Kg",
+      "harga": 65333.33333333333
+    },
+    {
+      "kode": "M.181",
+      "nama": "Bahan grouting tersedia jenis preformed",
+      "satuan": "Kg",
+      "harga": 24775
+    },
+    {
+      "kode": "M.182",
+      "nama": "Plastizier",
+      "satuan": "Kg",
+      "harga": 40000
+    },
+    {
+      "kode": "M.183",
+      "nama": "Rapid Setting Material (Beton Semen Fast Track < 24 jam)",
+      "satuan": "M3",
+      "harga": 2756809.0945542953
+    },
+    {
+      "kode": "M.184",
+      "nama": "Thermocouple",
+      "satuan": "Buah",
+      "harga": 25000
+    },
+    {
+      "kode": "M.185",
+      "nama": "Beton Struktur fc' 45 MPa",
+      "satuan": "M3",
+      "harga": 3175083.0360990115
+    },
+    {
+      "kode": "M.186",
+      "nama": "Beton Struktur fc' 20 MPa",
+      "satuan": "M4",
+      "harga": 2819816.252483682
+    },
+    {
+      "kode": "M.187",
+      "nama": "Baja Struktur Grade 345 (Kuat Leleh 345 MPa)",
+      "satuan": "Kg",
+      "harga": 17000
+    },
+    {
+      "kode": "M.188",
+      "nama": "Baja Struktur Grade 485 (Kuat Leleh 485 MPa)",
+      "satuan": "Kg",
+      "harga": 18000
+    },
+    {
+      "kode": "M.189",
+      "nama": "Baja Struktur Grade 690 (Kuat Leleh 690 Mpa untuk Tebal Pelat ≤ 2,5 inch)",
+      "satuan": "Kg",
+      "harga": 22000
+    },
+    {
+      "kode": "M.190",
+      "nama": "Baja Struktur Grade 690 (Kuat Leleh 620 Mpa untuk Tebal Pelat > 2,5 - 4,0 inch)",
+      "satuan": "Kg",
+      "harga": 19000
+    },
+    {
+      "kode": "M.191",
+      "nama": "Casing, diameter 800 mm",
+      "satuan": "Rp/M'",
+      "harga": 42464.6368180528
+    },
+    {
+      "kode": "M.192",
+      "nama": "Bahan turap kayu",
+      "satuan": "M3/M'",
+      "harga": 1300000
+    },
+    {
+      "kode": "M.193",
+      "nama": "Berat H Beam per m'",
+      "satuan": "Kg",
+      "harga": 18000
+    },
+    {
+      "kode": "M.194",
+      "nama": "Strand 1/2 inci",
+      "satuan": "Kg",
+      "harga": 19182.874571313347
+    },
+    {
+      "kode": "M.195",
+      "nama": "Perancah/ formwoks",
+      "satuan": "M2",
+      "harga": 45000
+    },
+    {
+      "kode": "M.196",
+      "nama": "Backer rod 5/6 inci",
+      "satuan": "M'",
+      "harga": 16777
+    },
+    {
+      "kode": "M.197",
+      "nama": "Kreosot",
+      "satuan": "Kg",
+      "harga": 10000
+    },
+    {
+      "kode": "M.198",
+      "nama": "Bonding Agent",
+      "satuan": "Kg",
+      "harga": 40000
+    },
+    {
+      "kode": "M.199",
+      "nama": "Cat dasar beton (epoxy zinc)",
+      "satuan": "Kg",
+      "harga": 150000
+    },
+    {
+      "kode": "M.200",
+      "nama": "Cat akhir protektif beton (MC Urethane)",
+      "satuan": "Kg",
+      "harga": 450000
+    },
+    {
+      "kode": "M.201",
+      "nama": "Cat akhir dekoratif beton  (polyurethane)",
+      "satuan": "Kg",
+      "harga": 150000
+    },
+    {
+      "kode": "M.202",
+      "nama": "Cat dasar baja (zinc rich)",
+      "satuan": "Kg",
+      "harga": 200000
+    },
+    {
+      "kode": "M.203",
+      "nama": "Cat akhir protektif baja (alkyd)",
+      "satuan": "Kg",
+      "harga": 98000
+    },
+    {
+      "kode": "M.204",
+      "nama": "FRP jenis E-glass untuk daerah kering",
+      "satuan": "M2",
+      "harga": 800000
+    },
+    {
+      "kode": "M.205",
+      "nama": "FRP jenis E-glass untuk daerah basah",
+      "satuan": "M2",
+      "harga": 875000
+    },
+    {
+      "kode": "M.206",
+      "nama": "FRP jenis glass untuk daerah kering",
+      "satuan": "M2",
+      "harga": 950000
+    },
+    {
+      "kode": "M.207",
+      "nama": "FRP jenis carbon untuk daerah kering",
+      "satuan": "M2",
+      "harga": 1200000
+    },
+    {
+      "kode": "M.208",
+      "nama": "FRP jenis carbon untuk daerah basah",
+      "satuan": "M2",
+      "harga": 1600000
+    },
+    {
+      "kode": "M.209",
+      "nama": "Baja untuk pelat buhul dan pelat ganjal",
+      "satuan": "Buah",
+      "harga": 15000
+    },
+    {
+      "kode": "M.210",
+      "nama": "Baut mutu tinggi A325 Tipe 1 diameter M25",
+      "satuan": "Buah",
+      "harga": 29465
+    },
+    {
+      "kode": "M.211",
+      "nama": "Baut Mutu Tinggi A490 Tipe 1 diameter M25",
+      "satuan": "Buah",
+      "harga": 19500
+    },
+    {
+      "kode": "M.212",
+      "nama": "Baut Biasa Grade A diameter M25",
+      "satuan": "Buah",
+      "harga": 15000
+    },
+    {
+      "kode": "M.213",
+      "nama": "Baut Biasa Grade B diameter M25",
+      "satuan": "Buah",
+      "harga": 12000
+    },
+    {
+      "kode": "M.214",
+      "nama": "Baut Biasa Grade C untuk anchor bolts diameter M25",
+      "satuan": "Buah",
+      "harga": 10000
+    },
+    {
+      "kode": "M.215",
+      "nama": "Elektroda Las SMAW",
+      "satuan": "Kg",
+      "harga": 28000
+    },
+    {
+      "kode": "M.216",
+      "nama": "Elektroda Las SAW",
+      "satuan": "Kg",
+      "harga": 28000
+    },
+    {
+      "kode": "M.217",
+      "nama": "Elektroda Las GMAW",
+      "satuan": "Kg",
+      "harga": 28000
+    },
+    {
+      "kode": "M.218",
+      "nama": "Elektroda Las FCAW",
+      "satuan": "Kg",
+      "harga": 28000
+    },
+    {
+      "kode": "M.219",
+      "nama": "Rotary Sand Paper",
+      "satuan": "M3",
+      "harga": 20000
+    },
+    {
+      "kode": "M.220",
+      "nama": "Paku jalan Tidak Memantul",
+      "satuan": "Buah",
+      "harga": 48000
+    },
+    {
+      "kode": "M.221",
+      "nama": "Paku Jalan Memantul  Bujur Sangkar",
+      "satuan": "Buah",
+      "harga": 54000
+    },
+    {
+      "kode": "M.222",
+      "nama": "Paku Jalan Memantul Persegi Panjang",
+      "satuan": "Buah",
+      "harga": 66000
+    },
+    {
+      "kode": "M.223",
+      "nama": "Baut dan Mur",
+      "satuan": "Buah",
+      "harga": 13000
+    },
+    {
+      "kode": "M.224",
+      "nama": "Cat dasar kayu",
+      "satuan": "Kg",
+      "harga": 48700
+    },
+    {
+      "kode": "M.225",
+      "nama": "Cat akhir protektif kayu",
+      "satuan": "Kg",
+      "harga": 59800
+    },
+    {
+      "kode": "M.226",
+      "nama": "Perkerasan beton fast track <8 jam",
+      "satuan": "Kg",
+      "harga": 3168340.8445542953
+    },
+    {
+      "kode": "M.227",
+      "nama": "Silicon Seal",
+      "satuan": "Kg",
+      "harga": 65333
+    },
+    {
+      "kode": "M.228",
+      "nama": "Karet Pengisi Sambungan Strip Seal",
+      "satuan": "M'",
+      "harga": 1200000
+    },
+    {
+      "kode": "M.229",
+      "nama": "Karet Pengisi Sambungan Compression Seal",
+      "satuan": "M'",
+      "harga": 1200000
+    },
+    {
+      "kode": "M.230",
+      "nama": "Sambungan siar muai tipe modular",
+      "satuan": "M'",
+      "harga": 40000
+    },
+    {
+      "kode": "M.231",
+      "nama": "Sambungan siar muai tipe finger plate",
+      "satuan": "M'",
+      "harga": 3500000
+    },
+    {
+      "kode": "M.232",
+      "nama": "Sambungan siar muai tipe dobel siku",
+      "satuan": "M'",
+      "harga": 1500000
+    },
+    {
+      "kode": "M.233",
+      "nama": "Penutup karet neoprene",
+      "satuan": "M'",
+      "harga": 1200000
+    },
+    {
+      "kode": "M.234",
+      "nama": "Landasan logam berongga (Pot Bearing)",
+      "satuan": "Buah",
+      "harga": 3331619.27623937
+    },
+    {
+      "kode": "M.235",
+      "nama": "Landasan logam jenis Spherical",
+      "satuan": "Buah",
+      "harga": 4500000
+    },
+    {
+      "kode": "M.236",
+      "nama": "Stopper Lateral dan Horizontal",
+      "satuan": "Buah",
+      "harga": 5500000
+    },
+    {
+      "kode": "M.237",
+      "nama": "Lem PVC",
+      "satuan": "Kg",
+      "harga": 45000
+    },
+    {
+      "kode": "M.238",
+      "nama": "Tiang sandaran baja",
+      "satuan": "M'",
+      "harga": 150000
+    },
+    {
+      "kode": "M.239",
+      "nama": "Deck Drain",
+      "satuan": "Buah",
+      "harga": 100000
+    },
+    {
+      "kode": "M.240",
+      "nama": "Pipa PVC",
+      "satuan": "M'",
+      "harga": 65000
+    },
+    {
+      "kode": "M.241",
+      "nama": "Pipa Baja",
+      "satuan": "M'",
+      "harga": 400000
+    },
+    {
+      "kode": "M.242",
+      "nama": "Sambungan Pipa PVC",
+      "satuan": "Buah",
+      "harga": 15000
+    },
+    {
+      "kode": "M.243",
+      "nama": "Sambungan Pipa Baja",
+      "satuan": "Buah",
+      "harga": 35000
+    },
+    {
+      "kode": "M.15a",
+      "nama": "Bronjong dengan kawat dilapisi galvanis",
+      "satuan": "Kg",
+      "harga": 22000
+    },
+    {
+      "kode": "M.15b",
+      "nama": "Bronjong dengan kawat dilapisi PVC",
+      "satuan": "Kg",
+      "harga": 22000
+    },
+    {
+      "kode": "M.244",
+      "nama": "Turap Beton",
+      "satuan": "M3",
+      "harga": 3046394.3263605614
+    },
+    {
+      "kode": "M.245",
+      "nama": "Tiang Pancang Kayu",
+      "satuan": "M3",
+      "harga": 2750000
+    },
+    {
+      "kode": "M.246",
+      "nama": "Plat sepatu tiang pancang / plat sambung",
+      "satuan": "Kg",
+      "harga": 15500
+    },
+    {
+      "kode": "M.247",
+      "nama": "Beton struktur bervolome besar, fc'30 MPa",
+      "satuan": "M3",
+      "harga": 3021525.3840312315
+    },
+    {
+      "kode": "M.248",
+      "nama": "Beton struktur bervolume besar, fc’25 Mpa",
+      "satuan": "M3",
+      "harga": 2870466.6146093616
+    },
+    {
+      "kode": "M.249",
+      "nama": "Beton struktur bervolume besar, fc’20 MPa",
+      "satuan": "M3",
+      "harga": 2805858.2456267616
+    },
+    {
+      "kode": "M.250",
+      "nama": "Beton struktur memadat sendiri, fc'30 MPa",
+      "satuan": "M3",
+      "harga": 2948610.3021964417
+    },
+    {
+      "kode": "M.251",
+      "nama": "Beton struktur memadat sendiri, fc’25 Mpa",
+      "satuan": "M3",
+      "harga": 2850714.9477869417
+    },
+    {
+      "kode": "M.252",
+      "nama": "Beton struktur memadat sendiri, fc’20 MPa",
+      "satuan": "M3",
+      "harga": 2807037.9137312216
+    },
+    {
+      "kode": "M.253",
+      "nama": "Beton Struktur, fc' 35 MPa",
+      "satuan": "M3",
+      "harga": 3046394.3263605614
+    },
+    {
+      "kode": "M.254",
+      "nama": "Peremaja Hangat",
+      "satuan": "Kg",
+      "harga": null
+    },
+    {
+      "kode": "M.255",
+      "nama": "Asphaltic plug",
+      "satuan": "Kg",
+      "harga": 45000
+    },
+    {
+      "kode": "M.256",
+      "nama": "Asphaltic plug Moveable",
+      "satuan": "Kg",
+      "harga": 45000
+    },
+    {
+      "kode": "M.256",
+      "nama": "accelerator",
+      "satuan": "Kg",
+      "harga": 17500
+    },
+    {
+      "kode": "M.257",
+      "nama": "Insulasi",
+      "satuan": "m2",
+      "harga": 300000
+    },
+    {
+      "kode": "M.258",
+      "nama": "Anyaman Kawat Baja Dilas",
+      "satuan": "Kg",
+      "harga": 32000
+    },
+    {
+      "kode": "M.259",
+      "nama": "Curing membrane",
+      "satuan": "Kg",
+      "harga": 200000
+    },
+    {
+      "kode": "M.260",
+      "nama": "Sambungan siar muai tipe Karet (Preformed T-shape)",
+      "satuan": "Kg",
+      "harga": 800000
+    },
+    {
+      "kode": "M.261",
+      "nama": "Bridging Plate PL 125 x 6",
+      "satuan": "Kg",
+      "harga": 15500
+    },
+    {
+      "kode": "M.262",
+      "nama": "Perletakan logam tipe fixed 150 Ton",
+      "satuan": "Buah",
+      "harga": 1500000
+    },
+    {
+      "kode": "M.263",
+      "nama": "Perletakan logam tipe movable 150 Ton",
+      "satuan": "Buah",
+      "harga": 2000000
+    },
+    {
+      "kode": "M.264",
+      "nama": "Elastomer  bearing pad; (450x400x45) mm3",
+      "satuan": "Buah",
+      "harga": 838000
+    },
+    {
+      "kode": "M.265",
+      "nama": "Beton fc 10 MPa",
+      "satuan": "M3",
+      "harga": 1740076.8222532696
+    },
+    {
+      "kode": "M.266",
+      "nama": "Marmer",
+      "satuan": "M2",
+      "harga": 400000
+    },
+    {
+      "kode": "M.267",
+      "nama": "Pohon Perdu",
+      "satuan": "Buah",
+      "harga": 15000
+    },
+    {
+      "kode": "M.268",
+      "nama": "Pohon Mahoni",
+      "satuan": "Buah",
+      "harga": 24000
+    },
+    {
+      "kode": "M.269",
+      "nama": "Grauting berbahan dasar semen",
+      "satuan": "Kg",
+      "harga": 350000
+    },
+    {
+      "kode": "M.270",
+      "nama": "Graut berbahan dasar Cellular Plastic",
+      "satuan": "Kg",
+      "harga": 350000
+    },
+    {
+      "kode": "M.271",
+      "nama": "Tanah humus",
+      "satuan": "M3",
+      "harga": 2500
+    },
+    {
+      "kode": "M.272",
+      "nama": "Pupuk",
+      "satuan": "Kg",
+      "harga": 16000
+    },
+    {
+      "kode": "M.273",
+      "nama": "Gebalan/ Rumput",
+      "satuan": "M2",
+      "harga": 3500
+    },
+    {
+      "kode": "M.274",
+      "nama": "Tanah Liat",
+      "satuan": "M3",
+      "harga": 150000
+    },
+    {
+      "kode": "M.275",
+      "nama": "Pipa Galvanise Dia 6\"",
+      "satuan": "M",
+      "harga": 200000
+    },
+    {
+      "kode": "M.276",
+      "nama": "Lampu Tipe Merkuri 400 Watt",
+      "satuan": "Buah",
+      "harga": 950000
+    },
+    {
+      "kode": "M.277",
+      "nama": "Lampu Tipe Merkuri 250 Watt",
+      "satuan": "Buah",
+      "harga": 700000
+    },
+    {
+      "kode": "M.278",
+      "nama": "Lampu LED 100 watt",
+      "satuan": "Buah",
+      "harga": 1900000
+    },
+    {
+      "kode": "M.279",
+      "nama": "Mortar",
+      "satuan": "M3",
+      "harga": 245200
+    },
+    {
+      "kode": "M.01",
+      "nama": "Pasir (umum)",
+      "satuan": "M3",
+      "harga": 254600
+    },
+    {
+      "kode": "M.016",
+      "nama": "Agregat (umum)",
+      "satuan": "M3",
+      "harga": 254600
+    },
+    {
+      "kode": "M.10a",
+      "nama": "Batu Kali (10a)",
+      "satuan": "M3",
+      "harga": 7032.258064516129
+    },
+    {
+      "kode": "M.39",
+      "nama": "Baja Tulangan (umum)",
+      "satuan": "Kg",
+      "harga": 8369
+    },
+    {
+      "kode": "M.5",
+      "nama": "Material (M.5)",
+      "satuan": "M3",
+      "harga": 254600
+    }
+  ]
+}

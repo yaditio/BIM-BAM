@@ -5,7 +5,17 @@ const fs = require('fs');
 const dataDir = process.env.BIM_BAM_DATA_DIR || __dirname;
 fs.mkdirSync(dataDir, { recursive: true });
 const dbPath = path.join(dataDir, 'bimbam.db');
+const existed = fs.existsSync(dbPath);
 const db = new DatabaseSync(dbPath);
+if (existed) {
+  const hasMetadata = db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='catalog_metadata'").get();
+  const imported = hasMetadata && db.prepare("SELECT 1 FROM catalog_metadata WHERE id = ?").get('ahs-id-0b1d16898bdf37296a64cd7e7e3a34c41de88662-v1');
+  if (!imported) {
+    const backup = `${dbPath}.pre-ahs-id-${Date.now()}-${process.pid}.bak`;
+    db.exec(`VACUUM INTO '${backup.replace(/'/g, "''")}'`);
+    console.log(`[Database] Backup created at ${backup}`);
+  }
+}
 
 console.log(`[Database] Initialized SQLite database at ${dbPath}`);
 
@@ -172,7 +182,16 @@ function initSchema() {
     db.exec("ALTER TABLE ifc_elements ADD COLUMN ifc_type_override TEXT;");
   } catch (e) {}
 
+  try {
+    db.exec("ALTER TABLE boq_items ADD COLUMN estimate_complete INTEGER;");
+  } catch (e) {}
+
   preloadDefaults();
+  const importer = require('./ahs-id-import.cjs');
+  importer.importCatalog(db);
+  importer.importAdditionalPrices(db);
+  importer.matchExistingPrices(db);
+  db.exec("UPDATE resources SET category = 'Material' WHERE lower(trim(category)) = 'kg'");
 }
 
 function preloadDefaults() {

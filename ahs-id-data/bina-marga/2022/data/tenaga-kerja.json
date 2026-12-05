@@ -1,0 +1,182 @@
+{
+  "version": "1.0.0",
+  "sumber": "Permen PUPR 1/2022",
+  "items": [
+    {
+      "kode": "L.01",
+      "nama": "Pekerja",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 24996.337301587304,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.02",
+      "nama": "Tukang",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 25827.265873015876,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.03",
+      "nama": "M a n d o r",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 30066.214285714286,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.04",
+      "nama": "Operator",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 30066.214285714286,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.05",
+      "nama": "Pembantu Operator",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 25803.297619047615,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.06",
+      "nama": "Sopir / Driver",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 30066.214285714286,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.07",
+      "nama": "Pembantu Sopir / Driver",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 25803.297619047615,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.08",
+      "nama": "Mekanik",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 28271.285714285714,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.09",
+      "nama": "Pembantu Mekanik",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 25803.297619047615,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.10",
+      "nama": "Kepala Tukang",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 28271.285714285714,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.11",
+      "nama": "Tenaga Ahli Muda S1 (1 Tahun)",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 114523.80952380954,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.12",
+      "nama": "Tenaga Ahli Muda S1 (5 Tahun)",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 151666.6666666667,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.16",
+      "nama": "CAD / CAM OPERATOR",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 64071.42857142857,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.17",
+      "nama": "SOFTWARE PROGRAMMER / IMPLEMENTER",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 75214.28571428571,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.18",
+      "nama": "HARDWARE TECHNICIAN",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 64071.42857142857,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.19",
+      "nama": "FACILITATOR",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 64071.42857142857,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.20",
+      "nama": "SENIOR ASSISTANT PROFESSIONAL STAFF",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 81714.28571428571,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.21",
+      "nama": "ASSISTANT PROFESSIONAL STAFF",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 77071.42857142857,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.22",
+      "nama": "SPECIAL TECHNICIAN / INSPECTOR",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 75214.28571428571,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.23",
+      "nama": "TECHNICIAN",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 64071.42857142857,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.24",
+      "nama": "INSPECTOR",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 64071.42857142857,
+      "jam_efektif": 7
+    },
+    {
+      "kode": "L.25",
+      "nama": "SURVEYOR",
+      "satuan": "OH",
+      "satuan_sumber": "Jam",
+      "harga_jam": 57571.42857142857,
+      "jam_efektif": 7
+    }
+  ]
+}

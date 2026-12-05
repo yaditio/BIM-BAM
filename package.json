@@ -44,6 +44,8 @@
       "preload.cjs",
       "server.cjs",
       "db.cjs",
+      "ahs-id-import.cjs",
+      "ahs-id-data/**/*",
       "ifc_tools.py",
       "Price Unit Analysis/**/*",
       "package.json"

@@ -1,0 +1,665 @@
+[
+  {
+    "kode_ahsp": "1.5.1",
+    "nama": "1 m2 Pasangan Geotekstil, Tipis ( > 100 s.d <400 gr/m2), Secara Manual",
+    "bidang": "cipta-karya",
+    "divisi": 1,
+    "sub_divisi": "1.5",
+    "satuan_bayar": "m2",
+    "jenis_kalkulasi": "fixed_coefficient",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "tenaga_kerja": [
+      {
+        "nama": "Pekerja",
+        "satuan": "OH",
+        "koefisien": 0.0119,
+        "harga_satuan_ref": 100000,
+        "ref": "L.01"
+      },
+      {
+        "nama": "Tukang las geotextile",
+        "satuan": "OH",
+        "koefisien": 0.0024,
+        "harga_satuan_ref": 145000,
+        "ref": "L.02"
+      },
+      {
+        "nama": "Mandor",
+        "satuan": "OH",
+        "koefisien": 0.0012,
+        "harga_satuan_ref": 200000,
+        "ref": "L.04"
+      }
+    ],
+    "bahan": [
+      {
+        "nama": "Geotextile >100 gr/m2",
+        "satuan": "m2",
+        "koefisien": 1.1,
+        "harga_satuan_ref": 17500
+      }
+    ],
+    "peralatan": [
+      {
+        "nama": "Mesin Las Gotextile",
+        "satuan": "hari",
+        "koefisien": 0.00238,
+        "harga_satuan_ref": 25000
+      }
+    ],
+    "harga_satuan_pekerjaan_ref": 23100,
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "SE Bina Konstruksi No. 68/SE/Dk/2024",
+      "halaman": "Geotekstil & Geomembran ",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    }
+  },
+  {
+    "kode_ahsp": "1.5.2",
+    "nama": "1 m2 Pasangan Geotekstil, Tipis ( > 100 s.d <400 gr/m2), Secara Mekanis",
+    "bidang": "cipta-karya",
+    "divisi": 1,
+    "sub_divisi": "1.5",
+    "satuan_bayar": "m2",
+    "jenis_kalkulasi": "fixed_coefficient",
+    "jenis_pekerjaan": "mekanis",
+    "is_lump_sum": false,
+    "tenaga_kerja": [
+      {
+        "nama": "Pekerja",
+        "satuan": "OH",
+        "koefisien": 0.0016,
+        "harga_satuan_ref": 100000,
+        "ref": "L.01"
+      },
+      {
+        "nama": "Tukang las geotextile",
+        "satuan": "OH",
+        "koefisien": 0.0008,
+        "harga_satuan_ref": 145000,
+        "ref": "L.02"
+      },
+      {
+        "nama": "Mandor",
+        "satuan": "OH",
+        "koefisien": 0.0002,
+        "harga_satuan_ref": 200000,
+        "ref": "L.04"
+      }
+    ],
+    "bahan": [
+      {
+        "nama": "Geotextile >100 gr/m2",
+        "satuan": "m2",
+        "koefisien": 1.1,
+        "harga_satuan_ref": 17500
+      }
+    ],
+    "peralatan": [
+      {
+        "nama": "Mesin Las Gotextile",
+        "satuan": "hari",
+        "koefisien": 0.0008,
+        "harga_satuan_ref": 25000
+      },
+      {
+        "nama": "Flat deck truck 7 ton",
+        "satuan": "hari",
+        "koefisien": 0.00015,
+        "harga_satuan_ref": 2700000
+      }
+    ],
+    "harga_satuan_pekerjaan_ref": 21900,
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "SE Bina Konstruksi No. 68/SE/Dk/2024",
+      "halaman": "Geotekstil & Geomembran ",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    }
+  },
+  {
+    "kode_ahsp": "1.5.3",
+    "nama": "1 m2 Pasangan Geotekstil, Tebal Sedang ( > 400 s.d <800 gr/m2), Secara Manual",
+    "bidang": "cipta-karya",
+    "divisi": 1,
+    "sub_divisi": "1.5",
+    "satuan_bayar": "m2",
+    "jenis_kalkulasi": "fixed_coefficient",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "tenaga_kerja": [
+      {
+        "nama": "Pekerja",
+        "satuan": "OH",
+        "koefisien": 0.016,
+        "harga_satuan_ref": 100000,
+        "ref": "L.01"
+      },
+      {
+        "nama": "Tukang las geotextile",
+        "satuan": "OH",
+        "koefisien": 0.0032,
+        "harga_satuan_ref": 145000,
+        "ref": "L.02"
+      },
+      {
+        "nama": "Mandor",
+        "satuan": "OH",
+        "koefisien": 0.0016,
+        "harga_satuan_ref": 200000,
+        "ref": "L.04"
+      }
+    ],
+    "bahan": [
+      {
+        "nama": "Geotextile >400 gr/m2",
+        "satuan": "m2",
+        "koefisien": 1.2,
+        "harga_satuan_ref": 21000
+      }
+    ],
+    "peralatan": [
+      {
+        "nama": "Mesin Las Gotextile",
+        "satuan": "hari",
+        "koefisien": 0.0032,
+        "harga_satuan_ref": 25000
+      }
+    ],
+    "harga_satuan_pekerjaan_ref": 30400,
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "SE Bina Konstruksi No. 68/SE/Dk/2024",
+      "halaman": "Geotekstil & Geomembran ",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    }
+  },
+  {
+    "kode_ahsp": "1.5.4",
+    "nama": "1 m2 Pasangan Geotekstil, Tebal Sedang ( > 400 s.d <800 gr/m2), Secara Semi Mekanis( untuk bangunan gedung)",
+    "bidang": "cipta-karya",
+    "divisi": 1,
+    "sub_divisi": "1.5",
+    "satuan_bayar": "m2",
+    "jenis_kalkulasi": "fixed_coefficient",
+    "jenis_pekerjaan": "semi-mekanis",
+    "is_lump_sum": false,
+    "tenaga_kerja": [
+      {
+        "nama": "Pekerja",
+        "satuan": "OH",
+        "koefisien": 0.0024,
+        "harga_satuan_ref": 100000,
+        "ref": "L.01"
+      },
+      {
+        "nama": "Tukang las geotextile",
+        "satuan": "OH",
+        "koefisien": 0.0012,
+        "harga_satuan_ref": 145000,
+        "ref": "L.02"
+      },
+      {
+        "nama": "Mandor",
+        "satuan": "OH",
+        "koefisien": 0.0002,
+        "harga_satuan_ref": 200000,
+        "ref": "L.04"
+      }
+    ],
+    "bahan": [
+      {
+        "nama": "Geotextile >100 gr/m2",
+        "satuan": "m2",
+        "koefisien": 1.2,
+        "harga_satuan_ref": 17500
+      }
+    ],
+    "peralatan": [
+      {
+        "nama": "Mesin Las Gotextile",
+        "satuan": "hari",
+        "koefisien": 0.0012,
+        "harga_satuan_ref": 25000
+      },
+      {
+        "nama": "Flat deck truck 7 ton",
+        "satuan": "hari",
+        "koefisien": 0.000147,
+        "harga_satuan_ref": 2700000
+      }
+    ],
+    "harga_satuan_pekerjaan_ref": 24000,
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "SE Bina Konstruksi No. 68/SE/Dk/2024",
+      "halaman": "Geotekstil & Geomembran ",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    }
+  },
+  {
+    "kode_ahsp": "1.5.5",
+    "nama": "1 m2 Pasangan Geotekstil, Tebal (  >800 gr/m2), Secara Manual ( untuk bangunan gedung)",
+    "bidang": "cipta-karya",
+    "divisi": 1,
+    "sub_divisi": "1.5",
+    "satuan_bayar": "m2",
+    "jenis_kalkulasi": "fixed_coefficient",
+    "jenis_pekerjaan": "manual",
+    "is_lump_sum": false,
+    "tenaga_kerja": [
+      {
+        "nama": "Pekerja",
+        "satuan": "OH",
+        "koefisien": 0.025,
+        "harga_satuan_ref": 100000,
+        "ref": "L.01"
+      },
+      {
+        "nama": "Tukang las geotextile",
+        "satuan": "OH",
+        "koefisien": 0.005,
+        "harga_satuan_ref": 145000,
+        "ref": "L.02"
+      },
+      {
+        "nama": "Mandor",
+        "satuan": "OH",
+        "koefisien": 0.0025,
+        "harga_satuan_ref": 200000,
+        "ref": "L.04"
+      }
+    ],
+    "bahan": [
+      {
+        "nama": "Geotextile >100 gr/m2",
+        "satuan": "m2",
+        "koefisien": 1.3,
+        "harga_satuan_ref": 17500
+      }
+    ],
+    "peralatan": [
+      {
+        "nama": "Mesin Las Gotextile",
+        "satuan": "hari",
+        "koefisien": 0.005,
+        "harga_satuan_ref": 25000
+      }
+    ],
+    "harga_satuan_pekerjaan_ref": 29200,
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "SE Bina Konstruksi No. 68/SE/Dk/2024",
+      "halaman": "Geotekstil & Geomembran ",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    }
+  },
+  {
+    "kode_ahsp": "1.5.6",
+    "nama": "1 m2 Pasangan Geotekstil, Tebal (  >800 gr/m2), Secara Semi Mekanis ( untuk bangunan gedung)",
+    "bidang": "cipta-karya",
+    "divisi": 1,
+    "sub_divisi": "1.5",
+    "satuan_bayar": "m2",
+    "jenis_kalkulasi": "fixed_coefficient",
+    "jenis_pekerjaan": "semi-mekanis",
+    "is_lump_sum": false,
+    "tenaga_kerja": [
+      {
+        "nama": "Pekerja",
+        "satuan": "OH",
+        "koefisien": 0.0036,
+        "harga_satuan_ref": 100000,
+        "ref": "L.01"
+      },
+      {
+        "nama": "Tukang las geotextile",
+        "satuan": "OH",
+        "koefisien": 0.0018,
+        "harga_satuan_ref": 145000,
+        "ref": "L.02"
+      },
+      {
+        "nama": "Mandor",
+        "satuan": "OH",
+        "koefisien": 0.0004,
+        "harga_satuan_ref": 200000,
+        "ref": "L.04"
+      }
+    ],
+    "bahan": [
+      {
+        "nama": "Geotextile >100 gr/m2",
+        "satuan": "m2",
+        "koefisien": 1.3,
+        "harga_satuan_ref": 17500
+      }
+    ],
+    "peralatan": [
+      {
+        "nama": "Mesin Las Gotextile",
+        "satuan": "hari",
+        "koefisien": 0.0018,
+        "harga_satuan_ref": 25000
+      },
+      {
+        "nama": "Flat deck truck 7 ton",
+        "satuan": "hari",
+        "koefisien": 0.000146,
+        "harga_satuan_ref": 2700000
+      }
+    ],
+    "harga_satuan_pekerjaan_ref": 26200,
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "SE Bina Konstruksi No. 68/SE/Dk/2024",
+      "halaman": "Geotekstil & Geomembran ",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    }
+  },
+  {
+    "kode_ahsp": "1.5.7",
+    "nama": "1 m2 Pasangan Geomembran, t=1,5 mm, secara semi mekanis",
+    "bidang": "cipta-karya",
+    "divisi": 1,
+    "sub_divisi": "1.5",
+    "satuan_bayar": "m2",
+    "jenis_kalkulasi": "fixed_coefficient",
+    "jenis_pekerjaan": "semi-mekanis",
+    "is_lump_sum": false,
+    "tenaga_kerja": [
+      {
+        "nama": "Pekerja",
+        "satuan": "OH",
+        "koefisien": 0.00476,
+        "harga_satuan_ref": 100000,
+        "ref": "L.01"
+      },
+      {
+        "nama": "Tukang las geotextile",
+        "satuan": "OH",
+        "koefisien": 0.00238,
+        "harga_satuan_ref": 145000,
+        "ref": "L.02"
+      },
+      {
+        "nama": "Kepala tukang",
+        "satuan": "OH",
+        "koefisien": 0.00024,
+        "harga_satuan_ref": 175000,
+        "ref": "L.03"
+      },
+      {
+        "nama": "Mandor",
+        "satuan": "OH",
+        "koefisien": 0.00008,
+        "harga_satuan_ref": 200000,
+        "ref": "L.04"
+      }
+    ],
+    "bahan": [
+      {
+        "nama": "Geomembran",
+        "satuan": "m2",
+        "koefisien": 1.1,
+        "harga_satuan_ref": 18950
+      }
+    ],
+    "peralatan": [
+      {
+        "nama": "Mesin Las Gotextile",
+        "satuan": "hari",
+        "koefisien": 0.002381,
+        "harga_satuan_ref": 25000
+      },
+      {
+        "nama": "Flat deck truck 7 ton",
+        "satuan": "hari",
+        "koefisien": 0.000143,
+        "harga_satuan_ref": 2700000
+      },
+      {
+        "nama": "Sewa Tripot",
+        "satuan": "hari",
+        "koefisien": 0.002381,
+        "harga_satuan_ref": 108000
+      }
+    ],
+    "harga_satuan_pekerjaan_ref": 24600,
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "SE Bina Konstruksi No. 68/SE/Dk/2024",
+      "halaman": "Geotekstil & Geomembran ",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    }
+  },
+  {
+    "kode_ahsp": "1.5.8",
+    "nama": "1 m2 Pasangan Geosynthetic Clay Liner (GCL), secara semi mekanis",
+    "bidang": "cipta-karya",
+    "divisi": 1,
+    "sub_divisi": "1.5",
+    "satuan_bayar": "m2",
+    "jenis_kalkulasi": "fixed_coefficient",
+    "jenis_pekerjaan": "semi-mekanis",
+    "is_lump_sum": false,
+    "tenaga_kerja": [
+      {
+        "nama": "Pekerja",
+        "satuan": "OH",
+        "koefisien": 0.00842,
+        "harga_satuan_ref": 100000,
+        "ref": "L.01"
+      },
+      {
+        "nama": "Tukang las geotextile",
+        "satuan": "OH",
+        "koefisien": 0.00211,
+        "harga_satuan_ref": 145000,
+        "ref": "L.02"
+      },
+      {
+        "nama": "Tukang Batu",
+        "satuan": "OH",
+        "koefisien": 0.00211,
+        "harga_satuan_ref": 145000,
+        "ref": "L.02"
+      },
+      {
+        "nama": "Kepala tukang",
+        "satuan": "OH",
+        "koefisien": 0.00042,
+        "harga_satuan_ref": 175000,
+        "ref": "L.03"
+      },
+      {
+        "nama": "Mandor",
+        "satuan": "OH",
+        "koefisien": 0.00014,
+        "harga_satuan_ref": 200000,
+        "ref": "L.04"
+      }
+    ],
+    "bahan": [
+      {
+        "nama": "Geosynthetic Clay Liner",
+        "satuan": "m2",
+        "koefisien": 1.3,
+        "harga_satuan_ref": 25000
+      },
+      {
+        "nama": "Bentonite",
+        "satuan": "kg",
+        "koefisien": 0.0331,
+        "harga_satuan_ref": 25000
+      },
+      {
+        "nama": "Angkur M16",
+        "satuan": "buah",
+        "koefisien": 21,
+        "harga_satuan_ref": 18500
+      }
+    ],
+    "peralatan": [
+      {
+        "nama": "Flat deck truck 7 ton",
+        "satuan": "hari",
+        "koefisien": 0.00015,
+        "harga_satuan_ref": 2700000
+      }
+    ],
+    "harga_satuan_pekerjaan_ref": 466100,
+    "margin": {
+      "overhead_pct": {
+        "label": "Biaya Umum (Overhead)",
+        "min": 0,
+        "max": 15,
+        "default": 10
+      },
+      "profit_pct": {
+        "label": "Keuntungan (Profit)",
+        "min": 0,
+        "max": 15,
+        "default": 5
+      },
+      "constraint": {
+        "rule": "10 <= overhead_pct + profit_pct <= 15"
+      }
+    },
+    "provenance": {
+      "sumber_regulasi": "SE Bina Konstruksi No. 68/SE/Dk/2024",
+      "halaman": "Geotekstil & Geomembran ",
+      "diverifikasi_oleh": null,
+      "tanggal_verifikasi": null,
+      "verification_tier": "auto-extracted"
+    }
+  }
+]
