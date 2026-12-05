@@ -174,6 +174,10 @@ The repository includes a comprehensive Playwright test script (`verify-p2.mjs`)
 ## 📄 License
 This project is licensed under the GNU Affero General Public License v3.0 (AGPLv3). See [LICENSE](LICENSE) for details.
 
+### DDC Revit converter
+
+The DDC Revit converter binaries are proprietary third-party software. BIM BAM does not own, bundle, or distribute them. Download and install the converter separately from [DDC’s releases](https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG/releases). The binaries are governed by [DDC’s license terms](https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG/blob/main/LICENSE), not BIM BAM’s AGPLv3 license or the MIT license that covers parts of DDC’s repository.
+
 ### ahs-id catalog data
 
 Bundled data: [ahs-id](https://github.com/rachmad-jenss/ahs-id),
