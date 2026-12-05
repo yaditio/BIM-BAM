@@ -14,10 +14,7 @@ app.use(express.json({ limit: '50mb' }));
 app.use(express.urlencoded({ limit: '50mb', extended: true }));
 
 // Ensure uploads directory exists
-let uploadDir = path.join(__dirname, 'uploads');
-if (uploadDir.includes('app.asar') && !uploadDir.includes('app.asar.unpacked')) {
-  uploadDir = uploadDir.replace('app.asar', 'app.asar.unpacked');
-}
+const uploadDir = path.join(process.env.BIM_BAM_DATA_DIR || __dirname, 'uploads');
 if (!fs.existsSync(uploadDir)) {
   fs.mkdirSync(uploadDir, { recursive: true });
 }
@@ -594,9 +591,25 @@ if (fs.existsSync(distPath)) {
 
 // --- AI Agent Chat Endpoint ---
 app.post('/api/ai/chat', async (req, res) => {
-  const { provider, apiKey, messages, tools } = req.body;
+  const { provider, apiKey, messages, tools, model, baseURL } = req.body;
+  const compatible = provider === 'openai-compatible';
+  let endpoint;
 
-  if (!apiKey && provider !== 'ollama') {
+  if (compatible) {
+    // Custom destinations are only available to the local BIM BAM UI.
+    const localOrigin = `http://${req.headers.host}`;
+    if (!/^(localhost|127\.0\.0\.1)(:\d+)?$/.test(req.headers.host || '') ||
+        (req.headers.origin !== localOrigin && !(req.headers.origin === 'http://localhost:3000' && req.headers.host === 'localhost:5000'))) {
+      return res.status(403).json({ error: 'Custom providers require the local BIM BAM UI.' });
+    }
+    endpoint = typeof baseURL === 'string' ? URL.parse(baseURL.trim()) : null;
+    if (!endpoint || !['http:', 'https:'].includes(endpoint.protocol) || endpoint.username || endpoint.password || endpoint.search || endpoint.hash ||
+        typeof model !== 'string' || !model.trim() || (apiKey != null && typeof apiKey !== 'string')) {
+      return res.status(400).json({ error: 'Enter an HTTP(S) API Base URL and a Model ID.' });
+    }
+  }
+
+  if (!apiKey && !compatible && provider !== 'ollama') {
     return res.status(400).json({ error: 'API key is required' });
   }
 
@@ -676,10 +689,7 @@ app.post('/api/ai/chat', async (req, res) => {
         content: response.text || ''
       });
 
-    } else if (provider === 'openai') {
-      const { OpenAI } = require('openai');
-      const openai = new OpenAI({ apiKey });
-
+    } else if (provider === 'openai' || compatible) {
       const formattedMessages = messages.map(msg => {
         const formatted = { role: msg.role, content: msg.content };
         if (msg.tool_calls) formatted.tool_calls = msg.tool_calls;
@@ -697,14 +707,30 @@ app.post('/api/ai/chat', async (req, res) => {
         }
       }));
 
-      console.log(`[Server] Requesting OpenAI with ${formattedMessages.length} messages`);
-      const chatCompletion = await openai.chat.completions.create({
-        model: 'gpt-4o-mini',
+      const payload = {
+        model: compatible ? model.trim() : 'gpt-4o-mini',
         messages: formattedMessages,
         tools: formattedTools.length > 0 ? formattedTools : undefined
-      });
+      };
+      let chatCompletion;
+      if (compatible) {
+        endpoint.pathname = `${endpoint.pathname.replace(/\/+$/, '')}/chat/completions`;
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', ...(apiKey ? { Authorization: `Bearer ${apiKey}` } : {}) },
+          body: JSON.stringify(payload),
+          redirect: 'error',
+          signal: AbortSignal.timeout(120_000)
+        });
+        if (!response.ok) return res.status(502).json({ error: `Compatible provider returned HTTP ${response.status}.` });
+        chatCompletion = await response.json();
+      } else {
+        const { OpenAI } = require('openai');
+        chatCompletion = await new OpenAI({ apiKey }).chat.completions.create(payload);
+      }
 
-      const choice = chatCompletion.choices[0];
+      const choice = chatCompletion.choices?.[0];
+      if (!choice?.message) return res.status(502).json({ error: 'Provider returned no chat message.' });
       return res.json({
         content: choice.message.content || '',
         tool_calls: choice.message.tool_calls || null
@@ -2692,7 +2718,9 @@ app.post('/api/mcp/result', (req, res) => {
   res.json({ success: true });
 });
 
-app.listen(PORT, () => {
-  console.log(`[Server] Express backend running at http://localhost:${PORT}`);
+const server = app.listen(Number(PORT), process.env.BIM_BAM_HOST || 'localhost', () => {
+  const port = server.address().port;
+  console.log(`[Server] Express backend listening on port ${port}`);
+  process.parentPort?.postMessage(port);
 });
 

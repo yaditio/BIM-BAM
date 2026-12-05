@@ -11,12 +11,14 @@ function startBackend() {
   // Start the server.cjs in a separate child process using utilityProcess to support ASAR
   serverProcess = utilityProcess.fork(serverPath, [], {
     stdio: 'pipe',
-    env: { ...process.env, NODE_ENV: 'production' }
+    env: {
+      ...process.env,
+      NODE_ENV: 'production',
+      ...(app.isPackaged ? { PORT: '0', BIM_BAM_HOST: '127.0.0.1', BIM_BAM_DATA_DIR: app.getPath('userData') } : {})
+    }
   });
 
-  serverProcess.on('spawn', () => {
-    console.log('[Electron Main] Backend process spawned successfully.');
-  });
+  if (app.isPackaged) serverProcess.once('message', (port) => createWindow(port));
 
   serverProcess.on('error', (err) => {
     console.error('[Electron Main] Backend process failed to spawn:', err);
@@ -35,7 +37,7 @@ function startBackend() {
   });
 }
 
-function createWindow() {
+function createWindow(port) {
   mainWindow = new BrowserWindow({
     width: 1280,
     height: 800,
@@ -57,8 +59,7 @@ function createWindow() {
     mainWindow.loadURL('http://localhost:3000');
     mainWindow.webContents.openDevTools();
   } else {
-    // In production, load the local Express server
-    mainWindow.loadURL('http://localhost:5000');
+    mainWindow.loadURL(`http://127.0.0.1:${port}`);
   }
 
   mainWindow.on('closed', () => {
@@ -67,17 +68,8 @@ function createWindow() {
 }
 
 app.whenReady().then(() => {
-  // Start backend Express server
   startBackend();
-  
-  // Create window
-  createWindow();
-
-  app.on('activate', () => {
-    if (BrowserWindow.getAllWindows().length === 0) {
-      createWindow();
-    }
-  });
+  if (!app.isPackaged) createWindow();
 });
 
 app.on('window-all-closed', () => {

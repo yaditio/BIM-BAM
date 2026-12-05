@@ -1,6 +1,6 @@
 {
   "name": "bim-bam",
-  "version": "1.1.0",
+  "version": "1.3.0",
   "description": "BIM Viewer with conversion, property filters, similarity selection, and cutting planes",
   "main": "electron-main.cjs",
   "type": "module",
@@ -43,6 +43,9 @@
       "electron-main.cjs",
       "preload.cjs",
       "server.cjs",
+      "db.cjs",
+      "ifc_tools.py",
+      "Price Unit Analysis/**/*",
       "package.json"
     ],
     "win": {

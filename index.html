@@ -601,6 +601,7 @@
                                 <select id="aiProviderSelect" class="form-input" style="width: 100%;">
                                     <option value="gemini">Google Gemini</option>
                                     <option value="openai">OpenAI (GPT)</option>
+                                    <option value="openai-compatible">OpenAI Compatible</option>
                                     <option value="anthropic">Anthropic Claude</option>
                                     <option value="ollama">Ollama (Local)</option>
                                 </select>
@@ -614,6 +615,14 @@
                                 <label for="openaiApiKey">OpenAI API Key</label>
                                 <input type="password" id="openaiApiKey" class="form-input" placeholder="Enter key..."
                                     style="width: 100%;">
+                            </div>
+                            <div class="form-group" id="compatibleProviderGroup" hidden>
+                                <label for="compatibleBaseUrl">API Base URL</label>
+                                <input type="url" id="compatibleBaseUrl" class="form-input" placeholder="https://provider.example/v1" style="width: 100%;">
+                                <label for="compatibleModel">Model ID</label>
+                                <input type="text" id="compatibleModel" class="form-input" style="width: 100%;">
+                                <label for="compatibleApiKey">API Key (if required)</label>
+                                <input type="password" id="compatibleApiKey" class="form-input" autocomplete="off" style="width: 100%;">
                             </div>
                             <div class="form-group" id="anthropicKeyGroup" style="display: none;">
                                 <label for="anthropicApiKey">Anthropic API Key</label>

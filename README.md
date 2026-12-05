@@ -1,6 +1,10 @@
 # BIM BAM - IFC & XKT Viewer
 
-BIM BAM is a web-based Building Information Modeling (BIM) viewer built with **Xeokit SDK**, **Vite**, and **Express**. It provides features for loading, converting, viewing, and querying IFC models directly in the web browser, with tools for estimation, measurements, and georeferencing.
+BIM BAM is a Building Information Modeling (BIM) viewer for the browser and Windows desktop, built with **Xeokit SDK**, **Vite**, **Express**, and **Electron**. It loads, converts, and inspects IFC models and includes tools for quantity takeoff, estimation, measurement, and georeferencing.
+
+## Windows Quick Start
+
+Double-click `dist_desktop/BIM BAM 1.1.0.exe` after building it. The portable Windows x64 executable needs no installer, companion folder, or separate development server. The app saves its SQLite database and uploads in the Electron user-data folder, not beside the executable. Some conversion and analysis tools still require external runtimes or services.
 
 ---
 
@@ -57,7 +61,6 @@ BIM BAM is a web-based Building Information Modeling (BIM) viewer built with **X
 * **Astronomic Solar Calculations**: Compute solar azimuth and altitude based on geographical coordinates (Easting/Northing converted dynamically to Latitude/Longitude via Proj4) and Date & Time using Jean Meeus' standard astronomical algorithms.
 * **Hemisphere Lighting Model**: Simulates a graduated sky hemisphere (gradient background matching the Three.js hemisphere light example), ground bounce reflection, and direct warm sunlight.
 * **3D Sun Helper**: Renders a bright yellow 3D sphere helper indicating the sun's position in the sky, and draws a ray pointing to the center of the scene bounding box.
-* **Smart Night Cycle**: Automatically switches to a dark starry sky gradient and sets direct sunlight intensity to zero when the sun sets.
 
 ### 10. Python & IfcOpenShell Tools Integration
 * **IFC Diff**: Compare any two loaded IFC models to highlight added (Green), changed (Yellow), and deleted elements.
@@ -73,6 +76,16 @@ BIM BAM is a web-based Building Information Modeling (BIM) viewer built with **X
 * **Flat CSV Import & Export**: Export and import entire price unit analysis definitions in a flat, spreadsheet-compatible CSV format.
 * **Mappings & Rules Target Synchronization**: Rules target column dynamically displays matching analysis codes alongside WBS classification codes, with safe form selection.
 * **Interactive Breakdown Editor**: Edit coefficients and waste factors inline inside the breakdown details table with automatic database saving, or add and delete resource rows instantly.
+
+### 12. AI Assistant
+
+Use the AI Assistant to inspect model properties, select elements, or control visibility. Choose a built-in provider or select **OpenAI Compatible** to connect to a local or hosted Chat Completions endpoint.
+
+1. Enter the **API Base URL**, such as `http://localhost:1234/v1`. Do not include `/chat/completions`; BIM BAM appends it.
+2. Enter the **Model ID** exactly as the provider lists it.
+3. Enter an **API Key** only if the provider requires one. BIM BAM does not save the key for this provider.
+
+Choose a model that supports function calling to use the BIM tools. Prompts and tool results are sent to the selected endpoint, so use a provider you trust with your model data. Custom endpoints are available from the local BIM BAM UI.
 
 ---
 
@@ -94,8 +107,11 @@ BIM BAM is a web-based Building Information Modeling (BIM) viewer built with **X
 │   └── inspect-exports.mjs
 ├── index.html                         # Client UI markup structure
 ├── main.js                            # Frontend application coordinator
+├── ai-agent.js                        # AI Assistant UI and BIM tools
 ├── style.css                          # stylesheet
-├── server.js                          # Express.js backend for XKT conversion
+├── server.cjs                         # Express backend and conversion APIs
+├── db.cjs                             # SQLite schema and data access
+├── electron-main.cjs                  # Windows desktop entry point
 ├── vite.config.js                     # Vite proxy & server configuration
 ├── verify-p2.mjs                      # Playwright automated integration tests
 ├── .gitignore                         # Configured git ignore definitions
@@ -107,9 +123,9 @@ BIM BAM is a web-based Building Information Modeling (BIM) viewer built with **X
 ## 🛠️ Getting Started
 
 ### Prerequisites
-* [Node.js](https://nodejs.org/) (v18 or higher recommended)
-* A modern web browser supporting WebGL2 and WebAssembly (Chrome, Edge, Firefox, or Safari)
-* Python 3.10+ (specifically, a conda environment matching the path configured in `server.cjs` with packages: `ifcopenshell`, `numpy`, `shapely`, `ifcdiff`, `ifcclash`)
+* [Node.js](https://nodejs.org/) 24 LTS recommended for development and packaging. The backend uses `node:sqlite`.
+* A modern web browser supporting WebGL2 and WebAssembly for browser use.
+* For Python-backed IFC tools only: Python 3.10+ with `ifcopenshell`, `numpy`, `shapely`, `ifcdiff`, and `ifcclash`. Update the interpreter path in `server.cjs` to match your environment.
 
 ### Installation
 1. Clone this repository to your local machine:
@@ -131,7 +147,20 @@ npm run dev
 * The **Vite Frontend Server** runs at `http://localhost:3000`.
 * The **Express Backend Server** runs at `http://localhost:5000` (API calls are proxied automatically).
 
-Open your browser to [http://localhost:3000](http://localhost:3000) to start using the app.
+Open your browser to [http://localhost:3000](http://localhost:3000) to start using the app. Use `npm run desktop:dev` to develop in Electron instead.
+
+### Building the Portable Windows Executable
+
+On Windows x64, run `npm run desktop:build` from the project directory. The portable executable is written to `dist_desktop/BIM BAM <version>.exe`.
+
+If Electron Builder cannot download Electron but `node_modules/electron/dist` already contains the Windows x64 runtime, reuse it:
+
+```powershell
+npm run build
+npx --no-install electron-builder --win portable --x64 --config.electronDist=node_modules/electron/dist
+```
+
+Electron Builder may still need internet access to download Windows packaging tools on the first build.
 
 ---
 
@@ -147,4 +176,4 @@ The repository includes a comprehensive Playwright test script (`verify-p2.mjs`)
 ---
 
 ## 📄 License
-This project is licensed under the GNU Affero General Public License v3.0 (AGPLv3) - see the [LICENSE](file:///e:/Documents/Practice/xeokit/BIM%20BAM/LICENSE) file for details.
+This project is licensed under the GNU Affero General Public License v3.0 (AGPLv3). See [LICENSE](LICENSE) for details.

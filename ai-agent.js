@@ -471,6 +471,10 @@ export function setupAiAgent() {
   const openaiInput = document.getElementById('openaiApiKey');
   const anthropicInput = document.getElementById('anthropicApiKey');
   const ollamaModelSelect = document.getElementById('ollamaModelSelect');
+  const compatibleGroup = document.getElementById('compatibleProviderGroup');
+  const compatibleBaseUrl = document.getElementById('compatibleBaseUrl');
+  const compatibleModel = document.getElementById('compatibleModel');
+  const compatibleKey = document.getElementById('compatibleApiKey');
   
   const chatInput = document.getElementById('aiChatInput');
   const btnSend = document.getElementById('btnSendAiChat');
@@ -528,6 +532,7 @@ export function setupAiAgent() {
     openaiGroup.style.display = val === 'openai' ? 'block' : 'none';
     anthropicGroup.style.display = val === 'anthropic' ? 'block' : 'none';
     ollamaModelGroup.style.display = val === 'ollama' ? 'block' : 'none';
+    compatibleGroup.hidden = val !== 'openai-compatible';
     if (val === 'ollama') {
       loadOllamaModels();
     }
@@ -702,8 +707,15 @@ Always perform requested actions by calling the appropriate tool. Give concise, 
     if (!text) return;
 
     const provider = providerSelect.value;
-    const apiKey = getApiKey();
-    if (!apiKey && provider !== 'ollama') {
+    const compatible = provider === 'openai-compatible';
+    const apiKey = compatible ? compatibleKey.value.trim() : getApiKey();
+    const baseURL = compatible ? compatibleBaseUrl.value.trim() : undefined;
+    const model = compatible ? compatibleModel.value.trim() : provider === 'ollama' ? ollamaModelSelect.value : undefined;
+    if (compatible && (!baseURL || !model)) {
+      appendMessage('error', 'Enter an API Base URL and Model ID.');
+      return;
+    }
+    if (!apiKey && !compatible && provider !== 'ollama') {
       appendMessage('error', 'Please enter your API Key.');
       return;
     }
@@ -717,11 +729,10 @@ Always perform requested actions by calling the appropriate tool. Give concise, 
     appendMessage('user', text);
     messages.push({ role: 'user', content: text });
 
-    await runChatLoop(apiKey);
+    await runChatLoop({ provider, apiKey, model, baseURL });
   };
 
-  const runChatLoop = async (apiKey) => {
-    const provider = providerSelect.value;
+  const runChatLoop = async (settings) => {
     
     const thinkingEl = document.createElement('div');
     thinkingEl.className = 'ai-message thinking';
@@ -733,13 +744,7 @@ Always perform requested actions by calling the appropriate tool. Give concise, 
       const response = await fetch('/api/ai/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          provider,
-          apiKey,
-          messages,
-          tools: aiTools,
-          model: provider === 'ollama' ? ollamaModelSelect.value : undefined
-        })
+        body: JSON.stringify({ ...settings, messages, tools: aiTools })
       });
 
       removeMessage(thinkingEl);
@@ -791,7 +796,7 @@ Always perform requested actions by calling the appropriate tool. Give concise, 
         });
         messages.push(...toolResponses);
 
-        await runChatLoop(apiKey);
+        await runChatLoop(settings);
       } else {
         const agentText = resData.content || "Done.";
         appendMessage('agent', agentText);

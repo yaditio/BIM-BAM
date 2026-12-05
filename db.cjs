@@ -2,7 +2,9 @@ const { DatabaseSync } = require('node:sqlite');
 const path = require('path');
 const fs = require('fs');
 
-const dbPath = path.join(__dirname, 'bimbam.db');
+const dataDir = process.env.BIM_BAM_DATA_DIR || __dirname;
+fs.mkdirSync(dataDir, { recursive: true });
+const dbPath = path.join(dataDir, 'bimbam.db');
 const db = new DatabaseSync(dbPath);
 
 console.log(`[Database] Initialized SQLite database at ${dbPath}`);
